@@ -2,7 +2,7 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_rooftarmac1",
+      "name": "concretenewb256",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -10,6 +10,13 @@
     },
     {
       "name": "sw_brewbrick01",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_apartmentblue1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -30,6 +37,13 @@
       "alpha": false
     },
     {
+      "name": "ws_ed_shop13",
+      "width": 512,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "ws_ed_shop13_door",
       "width": 128,
       "height": 256,
@@ -37,28 +51,7 @@
       "alpha": false
     },
     {
-      "name": "ws_apartmentblue1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_haightfrontage2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "ws_haight2btom",
-      "width": 512,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_haight2top5",
       "width": 512,
       "height": 128,
       "format": "DXT1",
@@ -72,16 +65,23 @@
       "alpha": false
     },
     {
-      "name": "ws_ed_shop13",
+      "name": "ws_haight2top5",
       "width": 512,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_haightfrontage2",
+      "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "concretenewb256",
-      "width": 128,
-      "height": 128,
+      "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

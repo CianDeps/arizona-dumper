@@ -2,21 +2,35 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_wood_doors2",
+      "name": "sl_clayroof01",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sl_presdoor01",
       "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sl_presdoor02",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sl_presroofedg01",
+      "width": 256,
       "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "yelloconc_LA",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sl_preswin06",
+      "name": "sl_preswallbot01",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -30,29 +44,15 @@
       "alpha": false
     },
     {
-      "name": "stainwin_law",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sl_preswallbot01",
+      "name": "sl_preswin06",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sl_presdoor02",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sl_presdoor01",
-      "width": 128,
+      "name": "sl_preswindbl01",
+      "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
@@ -65,23 +65,23 @@
       "alpha": false
     },
     {
-      "name": "sl_presroofedg01",
+      "name": "stainwin_law",
       "width": 128,
-      "height": 64,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sl_clayroof01",
-      "width": 256,
-      "height": 256,
+      "name": "ws_wood_doors2",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sl_preswindbl01",
-      "width": 256,
-      "height": 256,
+      "name": "yelloconc_LA",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     }

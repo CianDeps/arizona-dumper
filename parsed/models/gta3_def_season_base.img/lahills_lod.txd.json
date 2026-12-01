@@ -2,77 +2,7 @@
   "type": "txd",
   "textures": [
     {
-      "name": "BLOCKLOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "Bow_Abattoir_Conc2LOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "Bow_WarehousewallLOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "CE_4laneverge",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "concretewall22_256LOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "cunte_roadwideside",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "desertgravelgrass256LOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "desertgryard256LOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "desertstones256LOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "desgreengrassLOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "desgreengrassmixLOD",
+      "name": "sw_stonesLOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",
@@ -86,48 +16,6 @@
       "alpha": false
     },
     {
-      "name": "dirtblendlitLOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "dirttracksgrass256LOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "fourlanefreeway",
-      "width": 64,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "grassbrn2rockbrnGLOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "grassdead1blndLOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "indund_64LOD",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "laroadscentre1_lod",
       "width": 32,
       "height": 32,
@@ -135,7 +23,7 @@
       "alpha": false
     },
     {
-      "name": "pavetilealleyLOD",
+      "name": "Bow_WarehousewallLOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",
@@ -149,14 +37,70 @@
       "alpha": false
     },
     {
-      "name": "planks01LOD",
+      "name": "cunte_roadwideside",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "Bow_Abattoir_Conc2LOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "redbrickground256LOD",
+      "name": "fourlanefreeway",
+      "width": 64,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "CE_4laneverge",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "grassdead1blndLOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "dirtblendlitLOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "desertstones256LOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "desertgryard256LOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "desgreengrassmixLOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "planks01LOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",
@@ -170,14 +114,21 @@
       "alpha": false
     },
     {
-      "name": "stormdrain5_ntLOD",
+      "name": "sw_stonesgrassLOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sw_rockgrassB1LOD",
+      "name": "dirttracksgrass256LOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "grassbrn2rockbrnGLOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",
@@ -191,23 +142,58 @@
       "alpha": false
     },
     {
-      "name": "sw_stonesgrassLOD",
+      "name": "sw_rockgrassB1LOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sw_stonesLOD",
+      "name": "redbrickground256LOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "Tar_1linefreewyLOD",
-      "width": 64,
-      "height": 64,
+      "name": "indund_64LOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "desertgravelgrass256LOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "pavetilealleyLOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "desgreengrassLOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "Was_scrpyd_baler_floorLOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "stormdrain5_ntLOD",
+      "width": 32,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -219,7 +205,21 @@
       "alpha": false
     },
     {
-      "name": "Was_scrpyd_baler_floorLOD",
+      "name": "concretewall22_256LOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "Tar_1linefreewyLOD",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "BLOCKLOD",
       "width": 32,
       "height": 32,
       "format": "DXT1",

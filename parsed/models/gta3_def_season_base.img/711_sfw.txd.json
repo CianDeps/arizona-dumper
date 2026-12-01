@@ -2,30 +2,9 @@
   "type": "txd",
   "textures": [
     {
-      "name": "dt_carpark_line_texture",
-      "width": 64,
-      "height": 64,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "supasave_wintemp",
+      "name": "beachwall_law",
       "width": 128,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sw_sheddoor2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "staddoors1",
-      "width": 128,
-      "height": 128,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -37,25 +16,11 @@
       "alpha": false
     },
     {
-      "name": "pcut_bot_law",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "shingles2",
+      "name": "dt_carpark_line_texture",
       "width": 64,
       "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "supasave_sfw",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "mono1_sfe",
@@ -72,6 +37,13 @@
       "alpha": false
     },
     {
+      "name": "pcut_bot_law",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "rebrckwall_128",
       "width": 128,
       "height": 128,
@@ -79,14 +51,35 @@
       "alpha": false
     },
     {
-      "name": "beachwall_law",
-      "width": 128,
-      "height": 32,
+      "name": "shingles2",
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_rooftarmac1",
+      "name": "staddoors1",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "supasave_sfw",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "supasave_wintemp",
+      "width": 128,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sw_sheddoor2",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -94,6 +87,13 @@
     },
     {
       "name": "ws_carpark2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
       "format": "DXT1",

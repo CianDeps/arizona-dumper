@@ -3,8 +3,8 @@
   "textures": [
     {
       "name": "carparkwall1_256",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -33,7 +33,7 @@
       "name": "hedgealphad1",
       "width": 64,
       "height": 128,
-      "format": "DXT5",
+      "format": "\u0015",
       "alpha": true
     },
     {
@@ -66,15 +66,15 @@
     },
     {
       "name": "sl_roadbutt1",
-      "width": 512,
-      "height": 512,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
       "name": "trainground1",
-      "width": 512,
-      "height": 512,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

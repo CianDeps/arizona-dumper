@@ -45,8 +45,8 @@
     },
     {
       "name": "newtreeleaves128",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT5",
       "alpha": true
     },
@@ -59,29 +59,29 @@
     },
     {
       "name": "shingles1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "simplewall256",
       "width": 128,
       "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "simplewall256",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "stormdrain3_nt",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
       "name": "ws_patio1",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },

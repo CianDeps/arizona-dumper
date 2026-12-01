@@ -2,37 +2,23 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_hangardoor",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_trainstationwin1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "railgird32bit",
+      "name": "Alumox64",
       "width": 64,
       "height": 64,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_crossbeam1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
       "name": "concretenewb256",
       "width": 128,
       "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "railgird32bit",
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -58,6 +44,20 @@
       "alpha": false
     },
     {
+      "name": "ws_crossbeam1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
+      "name": "ws_hangardoor",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
@@ -65,11 +65,11 @@
       "alpha": false
     },
     {
-      "name": "Alumox64",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
+      "name": "ws_trainstationwin1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
+      "alpha": true
     }
   ]
 }

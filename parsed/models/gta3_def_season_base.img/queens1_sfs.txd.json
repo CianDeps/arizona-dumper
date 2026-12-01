@@ -2,8 +2,50 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_fancyshop1c",
-      "width": 512,
+      "name": "concretenewb256",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_artgallery",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_artgallery3",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_cinemasign1",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_cityhall3",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_cityhall4",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_doubledoor1",
+      "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
@@ -23,8 +65,8 @@
       "alpha": false
     },
     {
-      "name": "ws_doubledoor1",
-      "width": 256,
+      "name": "ws_fancyshop1c",
+      "width": 512,
       "height": 256,
       "format": "DXT1",
       "alpha": false
@@ -37,28 +79,7 @@
       "alpha": false
     },
     {
-      "name": "ws_artgallery3",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_cityhall4",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_artgallery",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_cityhall3",
+      "name": "ws_hoteldoor1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -72,16 +93,9 @@
       "alpha": false
     },
     {
-      "name": "concretenewb256",
+      "name": "ws_queens1",
       "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_hoteldoor1",
-      "width": 256,
-      "height": 256,
+      "height": 512,
       "format": "DXT1",
       "alpha": false
     },
@@ -89,20 +103,6 @@
       "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_cinemasign1",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_queens1",
-      "width": 128,
-      "height": 512,
       "format": "DXT1",
       "alpha": false
     }

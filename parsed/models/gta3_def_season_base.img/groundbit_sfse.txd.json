@@ -2,14 +2,35 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_rooftarmac1",
+      "name": "BLOCK2",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "concretenewb256",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_oldwarehouse10d",
+      "name": "desgreengrass",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "grassbrn2rockbrnG",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sw_olddrum1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -30,35 +51,14 @@
       "alpha": false
     },
     {
-      "name": "ws_sandstone1",
+      "name": "ws_oldwarehouse10d",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "BLOCK2",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "concretenewb256",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sw_olddrum1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "grassbrn2rockbrnG",
+      "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -72,7 +72,7 @@
       "alpha": false
     },
     {
-      "name": "desgreengrass",
+      "name": "ws_sandstone1",
       "width": 256,
       "height": 256,
       "format": "DXT1",

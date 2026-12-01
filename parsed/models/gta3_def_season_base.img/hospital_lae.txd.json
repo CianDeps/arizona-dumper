@@ -3,8 +3,8 @@
   "textures": [
     {
       "name": "carparkwall1_256",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -31,10 +31,17 @@
     },
     {
       "name": "Grass",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
+    },
+    {
+      "name": "gymshop1_LAe",
+      "width": 128,
+      "height": 128,
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "homies_2",
@@ -80,8 +87,8 @@
     },
     {
       "name": "marinadoor1_256",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -94,8 +101,8 @@
     },
     {
       "name": "ws_carpark3",
-      "width": 512,
-      "height": 512,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -105,13 +112,6 @@
       "height": 256,
       "format": "DXT1",
       "alpha": false
-    },
-    {
-      "name": "gymshop1_LAe",
-      "width": 128,
-      "height": 128,
-      "format": "DXT5",
-      "alpha": true
     }
   ]
 }

@@ -199,8 +199,8 @@
     },
     {
       "name": "carpark1_lod",
-      "width": 32,
-      "height": 32,
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -787,8 +787,8 @@
     },
     {
       "name": "lod_concretenewb256",
-      "width": 32,
-      "height": 32,
+      "width": 16,
+      "height": 16,
       "format": "DXT1",
       "alpha": false
     },
@@ -1111,8 +1111,8 @@
       "name": "sweetshoos_lod",
       "width": 64,
       "height": 64,
-      "format": "DXT1",
-      "alpha": false
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "taco_lod",
@@ -1144,8 +1144,8 @@
     },
     {
       "name": "ws_rooftarmac1LOD",
-      "width": 64,
-      "height": 64,
+      "width": 32,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },

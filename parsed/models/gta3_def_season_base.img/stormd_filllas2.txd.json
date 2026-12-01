@@ -9,9 +9,23 @@
       "alpha": true
     },
     {
+      "name": "dead_agave",
+      "width": 128,
+      "height": 64,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
       "name": "ganggraf04_LA",
       "width": 256,
       "height": 128,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
+      "name": "kb_ivy2_256",
+      "width": 256,
+      "height": 256,
       "format": "DXT5",
       "alpha": true
     },
@@ -21,20 +35,6 @@
       "height": 128,
       "format": "DXT1",
       "alpha": false
-    },
-    {
-      "name": "dead_agave",
-      "width": 128,
-      "height": 64,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "kb_ivy2_256",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
-      "alpha": true
     }
   ]
 }

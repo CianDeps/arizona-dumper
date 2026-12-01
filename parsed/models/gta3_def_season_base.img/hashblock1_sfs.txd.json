@@ -2,34 +2,6 @@
   "type": "txd",
   "textures": [
     {
-      "name": "Upt_Fence_Mesh",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "ws_carpark2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_carpark1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "Upt_Conc floorClean",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "Bow_Concrete_drip",
       "width": 128,
       "height": 128,
@@ -37,21 +9,7 @@
       "alpha": false
     },
     {
-      "name": "ws_streak_billbd",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sw_brewbrick01",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_rooftarmac1",
+      "name": "concretenewb256",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -65,18 +23,25 @@
       "alpha": false
     },
     {
-      "name": "ws_apartmentblue2",
+      "name": "sw_brewbrick01",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_haight3btm",
-      "width": 512,
+      "name": "Upt_Conc floorClean",
+      "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
+    },
+    {
+      "name": "Upt_Fence_Mesh",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "ws_apartmentblue1",
@@ -86,21 +51,35 @@
       "alpha": false
     },
     {
-      "name": "ws_hippy2",
-      "width": 128,
+      "name": "ws_apartmentblue2",
+      "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_hashbanner",
-      "width": 512,
-      "height": 64,
+      "name": "ws_carpark1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_carpark2",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
       "name": "ws_haight2top6",
+      "width": 512,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_haight3btm",
       "width": 512,
       "height": 256,
       "format": "DXT1",
@@ -121,16 +100,23 @@
       "alpha": false
     },
     {
-      "name": "ws_suburbansign",
+      "name": "ws_hashbanner",
       "width": 512,
-      "height": 128,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "concretenewb256",
+      "name": "ws_hippy2",
       "width": 128,
-      "height": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -138,6 +124,20 @@
       "name": "ws_spliff",
       "width": 128,
       "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_streak_billbd",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_suburbansign",
+      "width": 512,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     }

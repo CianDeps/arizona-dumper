@@ -12,7 +12,7 @@
       "name": "ws_drain",
       "width": 128,
       "height": 128,
-      "format": "DXT1",
+      "format": "\u0015",
       "alpha": true
     },
     {
@@ -45,8 +45,8 @@
     },
     {
       "name": "drain",
-      "width": 64,
-      "height": 64,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -59,8 +59,8 @@
     },
     {
       "name": "ws_freeway3",
-      "width": 512,
-      "height": 512,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

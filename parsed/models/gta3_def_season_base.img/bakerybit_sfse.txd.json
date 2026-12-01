@@ -2,37 +2,9 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_sandstone1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "desgreengrass",
       "width": 256,
       "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "frate64_yellow",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "frate_doors64yellow",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "frate_doors64",
-      "width": 64,
-      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -51,9 +23,30 @@
       "alpha": false
     },
     {
+      "name": "frate64_yellow",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "frate_doors128red",
       "width": 128,
       "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "frate_doors64",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "frate_doors64yellow",
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -79,7 +72,21 @@
       "alpha": false
     },
     {
-      "name": "ws_rooftarmac1",
+      "name": "ws_dickgoblinmural",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_doubledoor4",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_oldwarehouse10a",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -100,21 +107,7 @@
       "alpha": false
     },
     {
-      "name": "ws_oldwarehouse10a",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_doubledoor4",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_dickgoblinmural",
+      "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -124,6 +117,13 @@
       "name": "ws_rotten_concrete1",
       "width": 128,
       "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_sandstone1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

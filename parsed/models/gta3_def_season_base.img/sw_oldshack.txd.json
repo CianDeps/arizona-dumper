@@ -2,11 +2,25 @@
   "type": "txd",
   "textures": [
     {
-      "name": "hilltest2_LAS",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
-      "alpha": true
+      "name": "beachwalkway",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "black16",
+      "width": 16,
+      "height": 16,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "Gen_Log_End",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
     },
     {
       "name": "Gen_Rusty_Poll",
@@ -16,37 +30,16 @@
       "alpha": false
     },
     {
-      "name": "sw_pelts01",
+      "name": "hilltest2_LAS",
       "width": 256,
       "height": 256,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "sw_hubcaps",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
+      "format": "DXT5",
       "alpha": true
     },
     {
       "name": "oakbark64",
       "width": 64,
       "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "Gen_Log_End",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": true
-    },
-    {
-      "name": "beachwalkway",
-      "width": 128,
-      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -58,28 +51,14 @@
       "alpha": false
     },
     {
-      "name": "sw_cabshut01",
+      "name": "stonewall3_la",
       "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sw_cabwin01",
-      "width": 256,
       "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
       "name": "sw_barndoor1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sw_woodflloorsplat",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -100,16 +79,37 @@
       "alpha": false
     },
     {
-      "name": "stonewall3_la",
-      "width": 256,
+      "name": "sw_cabshut01",
+      "width": 128,
       "height": 256,
       "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sw_cabwin01",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sw_hubcaps",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
       "alpha": true
     },
     {
-      "name": "black16",
-      "width": 16,
-      "height": 16,
+      "name": "sw_pelts01",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
+      "name": "sw_woodflloorsplat",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

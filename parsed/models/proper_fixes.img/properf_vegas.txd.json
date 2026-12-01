@@ -3,8 +3,8 @@
   "textures": [
     {
       "name": "black32",
-      "width": 4,
-      "height": 4,
+      "width": 32,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -97,7 +97,7 @@
       "width": 128,
       "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "vgsnscafold_256",
@@ -115,10 +115,10 @@
     },
     {
       "name": "old_corugwal_256",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "italyawalll64",

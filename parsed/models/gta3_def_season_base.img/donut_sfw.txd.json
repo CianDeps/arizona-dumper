@@ -2,23 +2,9 @@
   "type": "txd",
   "textures": [
     {
-      "name": "TUFF_nut3",
+      "name": "donut1_sfw",
       "width": 256,
       "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "donut3_sfw",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "tuff_nut2",
-      "width": 128,
-      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -30,35 +16,21 @@
       "alpha": false
     },
     {
-      "name": "donut1_sfw",
+      "name": "donut3_sfw",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "grass128hv_blend_",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "grass128hv_blend_",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_alley_conc1",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "pierbuild_btm1",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_rooftarmac1",
+      "name": "Grass_128HV",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -72,9 +44,9 @@
       "alpha": false
     },
     {
-      "name": "ws_airportwin1",
-      "width": 256,
-      "height": 64,
+      "name": "pierbuild_btm1",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -86,6 +58,27 @@
       "alpha": false
     },
     {
+      "name": "tuff_nut2",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "TUFF_nut3",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_airportwin1",
+      "width": 256,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "ws_alley2_128_dirt",
       "width": 256,
       "height": 256,
@@ -93,9 +86,16 @@
       "alpha": false
     },
     {
-      "name": "Grass_128HV",
+      "name": "ws_alley_conc1",
       "width": 128,
       "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

@@ -2,9 +2,23 @@
   "type": "txd",
   "textures": [
     {
+      "name": "Bow_Abpave_Gen",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "Bow_church_grass_alt",
-      "width": 128,
-      "height": 128,
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ferry_build14",
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -16,21 +30,14 @@
       "alpha": false
     },
     {
-      "name": "Bow_Abpave_Gen",
+      "name": "gz_vicdoor1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sl_vicwall02",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sl_vicwin02",
+      "name": "gz_vicdoor2",
       "width": 128,
       "height": 256,
       "format": "DXT1",
@@ -38,13 +45,6 @@
     },
     {
       "name": "sl_vicbrikwall01",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -65,6 +65,13 @@
       "alpha": false
     },
     {
+      "name": "sl_vicwall02",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "sl_vicwin01",
       "width": 128,
       "height": 256,
@@ -72,23 +79,16 @@
       "alpha": false
     },
     {
-      "name": "gz_vicdoor1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "gz_vicdoor2",
+      "name": "sl_vicwin02",
       "width": 128,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ferry_build14",
-      "width": 64,
-      "height": 64,
+      "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

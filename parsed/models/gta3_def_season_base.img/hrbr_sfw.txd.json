@@ -2,16 +2,9 @@
   "type": "txd",
   "textures": [
     {
-      "name": "cratetop128",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "fancy_slab128",
-      "width": 128,
-      "height": 128,
+      "name": "coasty_bit3_sfe",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -23,9 +16,9 @@
       "alpha": false
     },
     {
-      "name": "coasty_bit3_sfe",
-      "width": 256,
-      "height": 256,
+      "name": "coasty_bit_sfe",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -33,11 +26,18 @@
       "name": "coasty_fencet_sfe",
       "width": 128,
       "height": 128,
-      "format": "DXT3",
+      "format": "DXT5",
       "alpha": true
     },
     {
-      "name": "coasty_bit_sfe",
+      "name": "cratetop128",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "fancy_slab128",
       "width": 128,
       "height": 128,
       "format": "DXT1",

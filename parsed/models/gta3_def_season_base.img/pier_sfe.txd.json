@@ -2,9 +2,30 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_rooftarmac1",
-      "width": 256,
-      "height": 256,
+      "name": "ferry_build1",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ferry_build14",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ferry_build2",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ferry_build4",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -23,35 +44,14 @@
       "alpha": false
     },
     {
-      "name": "ferry_build14",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ferry_build1",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ferry_build2",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "pierhead2_sfe",
+      "name": "pierhead1_sfe",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "pierhead1_sfe",
+      "name": "pierhead2_sfe",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -72,9 +72,9 @@
       "alpha": false
     },
     {
-      "name": "ferry_build4",
-      "width": 128,
-      "height": 128,
+      "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

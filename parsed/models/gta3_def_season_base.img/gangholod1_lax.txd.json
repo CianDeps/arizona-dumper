@@ -24,15 +24,15 @@
     },
     {
       "name": "ws_roof_lod",
-      "width": 32,
-      "height": 32,
+      "width": 16,
+      "height": 16,
       "format": "DXT1",
       "alpha": false
     },
     {
       "name": "grassdeadbrn_lod",
-      "width": 32,
-      "height": 32,
+      "width": 16,
+      "height": 16,
       "format": "DXT1",
       "alpha": false
     },
@@ -47,22 +47,22 @@
       "name": "ganghoos4_lod",
       "width": 64,
       "height": 64,
-      "format": "DXT1",
-      "alpha": false
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "ganghoos5_lod",
       "width": 64,
       "height": 64,
-      "format": "DXT1",
-      "alpha": false
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "compfukhoos3_lod",
       "width": 64,
       "height": 64,
-      "format": "DXT1",
-      "alpha": false
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "compfukhoos2_lod",

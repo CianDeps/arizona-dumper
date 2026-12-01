@@ -2,6 +2,13 @@
   "type": "txd",
   "textures": [
     {
+      "name": "concretenewb256",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "desgreengrass",
       "width": 256,
       "height": 256,
@@ -16,20 +23,6 @@
       "alpha": false
     },
     {
-      "name": "ws_traingravelblend",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "concretenewb256",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "metpatshadow32",
       "width": 32,
       "height": 32,
@@ -38,6 +31,13 @@
     },
     {
       "name": "ws_traingravel",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_traingravelblend",
       "width": 256,
       "height": 256,
       "format": "DXT1",

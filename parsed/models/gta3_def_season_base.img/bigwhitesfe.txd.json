@@ -2,72 +2,23 @@
   "type": "txd",
   "textures": [
     {
-      "name": "zombotech1",
-      "width": 256,
+      "name": "archgrnd1_SFE",
+      "width": 128,
       "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "forestfloor3",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "zombotech2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "zombotech3",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "clubpole_SFw",
-      "width": 32,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "helix2_sfe",
-      "width": 64,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "recessed_light_SF",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "bigwhite_6",
+      "name": "archgrnd2_SFE",
       "width": 128,
-      "height": 64,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "bigwhite_5",
+      "name": "archgrnd3_SFE",
       "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "bigwhite_4",
-      "width": 256,
-      "height": 256,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -86,6 +37,55 @@
       "alpha": false
     },
     {
+      "name": "bigwhite_4",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "bigwhite_5",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "bigwhite_6",
+      "width": 128,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "clubpole_SFw",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "forestfloor3",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "helix2_sfe",
+      "width": 64,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "liftdoors_kb_256",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "lomall_ext2_",
       "width": 128,
       "height": 64,
@@ -93,8 +93,15 @@
       "alpha": false
     },
     {
-      "name": "ws_rooftarmac1",
+      "name": "recessed_light_SF",
       "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sfe_arch1",
+      "width": 128,
       "height": 256,
       "format": "DXT1",
       "alpha": false
@@ -105,6 +112,55 @@
       "height": 256,
       "format": "DXT1",
       "alpha": false
+    },
+    {
+      "name": "sfe_arch2",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sfe_arch3",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sfe_arch4",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sfe_arch5",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sfe_arch6",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
+      "name": "sfe_arch7",
+      "width": 64,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sfe_arch8",
+      "width": 64,
+      "height": 64,
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "sfe_arch9",
@@ -121,9 +177,9 @@
       "alpha": false
     },
     {
-      "name": "liftdoors_kb_256",
-      "width": 128,
-      "height": 128,
+      "name": "stonesteps1",
+      "width": 64,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -135,86 +191,30 @@
       "alpha": false
     },
     {
-      "name": "sfe_arch8",
-      "width": 64,
-      "height": 64,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "sfe_arch7",
-      "width": 64,
-      "height": 32,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sfe_arch6",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "archgrnd3_SFE",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "archgrnd2_SFE",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "archgrnd1_SFE",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sfe_arch1",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sfe_arch4",
+      "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sfe_arch2",
+      "name": "zombotech1",
       "width": 256,
       "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sfe_arch5",
+      "name": "zombotech2",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "sfe_arch3",
+      "name": "zombotech3",
       "width": 256,
       "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "stonesteps1",
-      "width": 64,
-      "height": 32,
       "format": "DXT1",
       "alpha": false
     }

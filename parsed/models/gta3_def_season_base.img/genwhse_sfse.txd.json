@@ -2,21 +2,7 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_HARRYPLUMS",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "cabin6",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "slab64",
       "width": 64,
       "height": 64,
       "format": "DXT1",
@@ -30,9 +16,16 @@
       "alpha": false
     },
     {
-      "name": "ws_oldwarehouse9",
+      "name": "slab64",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_HARRYPLUMS",
       "width": 256,
-      "height": 256,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -51,7 +44,7 @@
       "alpha": false
     },
     {
-      "name": "ws_whousedoor1",
+      "name": "ws_oldwarehouse9",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -59,6 +52,13 @@
     },
     {
       "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_whousedoor1",
       "width": 256,
       "height": 256,
       "format": "DXT1",

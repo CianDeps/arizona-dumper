@@ -2,6 +2,13 @@
   "type": "txd",
   "textures": [
     {
+      "name": "Bow_Loadingbay_Door",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "ws_oldwarehouse1",
       "width": 256,
       "height": 256,
@@ -16,21 +23,14 @@
       "alpha": false
     },
     {
-      "name": "Bow_Loadingbay_Door",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_whousedoor1",
+      "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_rooftarmac1",
+      "name": "ws_whousedoor1",
       "width": 256,
       "height": 256,
       "format": "DXT1",

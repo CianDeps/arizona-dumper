@@ -2,28 +2,28 @@
   "type": "txd",
   "textures": [
     {
-      "name": "stormdrain7",
+      "name": "Alumox64",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "black32",
+      "width": 32,
+      "height": 32,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "carpet_red_256",
       "width": 128,
       "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_carparknew2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "grasslawnfade_256",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "stones256",
+      "name": "crazy paving",
       "width": 128,
       "height": 128,
       "format": "DXT1",
@@ -37,34 +37,6 @@
       "alpha": false
     },
     {
-      "name": "ws_awning",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_vankhoffsign",
-      "width": 512,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "Alumox64",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_usflagcrumpled",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "gold128",
       "width": 64,
       "height": 64,
@@ -72,21 +44,56 @@
       "alpha": false
     },
     {
-      "name": "ws_hotelrail",
-      "width": 64,
-      "height": 128,
-      "format": "DXT3",
-      "alpha": true
+      "name": "grasslawnfade_256",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
     },
     {
-      "name": "ws_hotel5",
+      "name": "rooftiles2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "stones256",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "stormdrain7",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_awning",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_bigblackdoor",
       "width": 128,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_bigblackdoor",
+      "name": "ws_carparknew2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_hotel1",
       "width": 128,
       "height": 256,
       "format": "DXT1",
@@ -100,7 +107,7 @@
       "alpha": false
     },
     {
-      "name": "ws_hotel1",
+      "name": "ws_hotel5",
       "width": 128,
       "height": 256,
       "format": "DXT1",
@@ -114,18 +121,11 @@
       "alpha": false
     },
     {
-      "name": "carpet_red_256",
-      "width": 128,
+      "name": "ws_hotelrail",
+      "width": 64,
       "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "rooftiles2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "ws_stationfloor",
@@ -135,15 +135,15 @@
       "alpha": false
     },
     {
-      "name": "black32",
-      "width": 32,
-      "height": 32,
+      "name": "ws_usflagcrumpled",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "crazy paving",
-      "width": 128,
+      "name": "ws_vankhoffsign",
+      "width": 512,
       "height": 128,
       "format": "DXT1",
       "alpha": false

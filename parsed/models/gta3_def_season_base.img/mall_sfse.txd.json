@@ -2,27 +2,6 @@
   "type": "txd",
   "textures": [
     {
-      "name": "concretenewb256",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_trainstationwin2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_shopfront1a",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "brickred2",
       "width": 128,
       "height": 128,
@@ -30,23 +9,30 @@
       "alpha": false
     },
     {
-      "name": "ws_grilleshade",
+      "name": "concpanel_la",
       "width": 128,
       "height": 128,
-      "format": "DXT3",
-      "alpha": true
+      "format": "DXT1",
+      "alpha": false
     },
     {
-      "name": "ws_carpark1",
+      "name": "concretenewb256",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_carpark2",
-      "width": 256,
-      "height": 256,
+      "name": "corporate3green_128",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "girder2_grey_64HV",
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -65,6 +51,27 @@
       "alpha": false
     },
     {
+      "name": "ws_carpark1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_carpark2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_grilleshade",
+      "width": 128,
+      "height": 128,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
       "name": "ws_rooftarmac2",
       "width": 128,
       "height": 128,
@@ -72,23 +79,16 @@
       "alpha": false
     },
     {
-      "name": "girder2_grey_64HV",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "concpanel_la",
-      "width": 128,
+      "name": "ws_shopfront1a",
+      "width": 256,
       "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "corporate3green_128",
-      "width": 128,
-      "height": 128,
+      "name": "ws_trainstationwin2",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

@@ -101,8 +101,8 @@
     },
     {
       "name": "weelecbox",
-      "width": 256,
-      "height": 256,
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -122,8 +122,8 @@
     },
     {
       "name": "newhedgea",
-      "width": 128,
-      "height": 128,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -157,8 +157,8 @@
     },
     {
       "name": "cuntroad01_law",
-      "width": 512,
-      "height": 512,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -188,7 +188,7 @@
       "width": 256,
       "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "melrsign05_LA",
@@ -286,14 +286,14 @@
       "width": 128,
       "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "ws_boxhouse_wins2",
       "width": 256,
       "height": 256,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "downtwin17_b",
@@ -307,7 +307,7 @@
       "width": 256,
       "height": 256,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "aarprt3LAS_new2b",
@@ -391,14 +391,14 @@
       "width": 128,
       "height": 32,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "ws_tunnelwall2",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "CJ_SPRUNK_FRONT2",
@@ -412,7 +412,7 @@
       "width": 256,
       "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "d1279063",
@@ -426,28 +426,28 @@
       "width": 256,
       "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "heat_01",
       "width": 256,
       "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "man_cellarfloor128",
-      "width": 128,
-      "height": 128,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "prolaps02",
       "width": 256,
       "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "subwsign454",
@@ -461,14 +461,14 @@
       "width": 128,
       "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "ladukfeen1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "pierfenc_LAw2b",
@@ -486,29 +486,29 @@
     },
     {
       "name": "dirt64b2",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": true
-    },
-    {
-      "name": "newlawdoor",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": true
-    },
-    {
-      "name": "banding3_64HV",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "Bow_church_dirt",
+      "name": "newlawdoor",
       "width": 128,
-      "height": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "banding3_64HV",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "Bow_church_dirt",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -535,8 +535,8 @@
     },
     {
       "name": "dt_road_stoplinea",
-      "width": 512,
-      "height": 512,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -549,8 +549,8 @@
     },
     {
       "name": "ws_wetsand",
-      "width": 512,
-      "height": 512,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -717,15 +717,15 @@
     },
     {
       "name": "Grass",
-      "width": 256,
-      "height": 256,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
       "name": "concretedust2_256128",
-      "width": 128,
-      "height": 128,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

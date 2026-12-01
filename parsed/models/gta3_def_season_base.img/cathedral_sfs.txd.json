@@ -2,20 +2,6 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_woodyhedge",
-      "width": 256,
-      "height": 128,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "policeha02black_128",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "concpanel_la",
       "width": 128,
       "height": 128,
@@ -30,9 +16,9 @@
       "alpha": false
     },
     {
-      "name": "ws_coppersheet",
-      "width": 256,
-      "height": 256,
+      "name": "policeha02black_128",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -58,6 +44,20 @@
       "alpha": false
     },
     {
+      "name": "ws_coppersheet",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_floortiles4",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "ws_football_lines2",
       "width": 256,
       "height": 256,
@@ -72,11 +72,11 @@
       "alpha": false
     },
     {
-      "name": "ws_floortiles4",
+      "name": "ws_woodyhedge",
       "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
+      "height": 128,
+      "format": "DXT5",
+      "alpha": true
     }
   ]
 }

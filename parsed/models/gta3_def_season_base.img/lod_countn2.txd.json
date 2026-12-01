@@ -724,8 +724,8 @@
     },
     {
       "name": "pavebsand256",
-      "width": 32,
-      "height": 32,
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -829,8 +829,8 @@
     },
     {
       "name": "Tar_1linefreewy",
-      "width": 64,
-      "height": 64,
+      "width": 32,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -843,8 +843,8 @@
     },
     {
       "name": "Tar_freewyleft",
-      "width": 64,
-      "height": 64,
+      "width": 32,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -857,8 +857,8 @@
     },
     {
       "name": "Tar_lineslipway",
-      "width": 64,
-      "height": 64,
+      "width": 32,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -941,8 +941,8 @@
     },
     {
       "name": "ws_rooftarmac1LOD",
-      "width": 64,
-      "height": 64,
+      "width": 32,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -962,10 +962,10 @@
     },
     {
       "name": "des_pave_trackstart",
-      "width": 32,
-      "height": 32,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     }
   ]
 }

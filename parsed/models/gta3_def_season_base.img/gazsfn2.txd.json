@@ -2,7 +2,14 @@
   "type": "txd",
   "textures": [
     {
-      "name": "law_gazgrn7",
+      "name": "Bow_Smear_Cement",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "law_gazgrn1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -16,30 +23,16 @@
       "alpha": false
     },
     {
-      "name": "sw_wind19",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "Bow_Smear_Cement",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_rooftarmac1",
+      "name": "law_gazgrn7",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "law_gazgrn1",
-      "width": 256,
-      "height": 256,
+      "name": "pawn_door01",
+      "width": 64,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -51,9 +44,16 @@
       "alpha": false
     },
     {
-      "name": "pawn_door01",
-      "width": 64,
+      "name": "sw_wind19",
+      "width": 256,
       "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

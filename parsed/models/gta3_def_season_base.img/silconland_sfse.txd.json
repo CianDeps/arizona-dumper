@@ -2,7 +2,28 @@
   "type": "txd",
   "textures": [
     {
-      "name": "rocktbrn128blnd",
+      "name": "desertstones256",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "desgreengrass",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "dt_road2grasstype4",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "grasstype4",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -16,49 +37,21 @@
       "alpha": false
     },
     {
-      "name": "rocktq128blender",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "desertstones256",
+      "name": "rocktbrn128blnd",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "dt_road2grasstype4",
-      "width": 128,
-      "height": 128,
+      "name": "rocktq128blender",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
       "name": "rocktq128_grass4blend",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "grasstype4",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "Tar_1line256HV",
-      "width": 512,
-      "height": 512,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "desgreengrass",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -68,6 +61,13 @@
       "name": "stones256",
       "width": 128,
       "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "Tar_1line256HV",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

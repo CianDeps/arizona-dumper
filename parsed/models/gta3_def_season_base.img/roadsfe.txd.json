@@ -2,21 +2,42 @@
   "type": "txd",
   "textures": [
     {
-      "name": "concretenewb256128",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "Bow_church_grass_alt",
-      "width": 128,
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "concretenewb256128",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sf_junction3",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sf_junction5",
+      "width": 256,
       "height": 128,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_carpark2",
+      "name": "sf_pave6",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sf_road5",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -30,30 +51,9 @@
       "alpha": false
     },
     {
-      "name": "sf_pave6",
-      "width": 512,
-      "height": 512,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sf_road5",
-      "width": 512,
-      "height": 512,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sf_junction5",
-      "width": 512,
+      "name": "ws_carpark2",
+      "width": 256,
       "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sf_junction3",
-      "width": 512,
-      "height": 512,
       "format": "DXT1",
       "alpha": false
     }

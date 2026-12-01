@@ -3,9 +3,9 @@
   "textures": [
     {
       "name": "crackedgroundb",
-      "width": 512,
-      "height": 512,
-      "format": "DXT3",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
       "alpha": true
     },
     {
@@ -62,7 +62,7 @@
       "width": 64,
       "height": 64,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "steel64",
@@ -129,8 +129,8 @@
     },
     {
       "name": "ws_runwaytarmac",
-      "width": 128,
-      "height": 128,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -166,7 +166,7 @@
       "name": "ws_skidmarks",
       "width": 128,
       "height": 128,
-      "format": "DXT3",
+      "format": "DXT5",
       "alpha": true
     }
   ]

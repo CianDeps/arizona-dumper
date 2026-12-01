@@ -2,22 +2,22 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_skywins4",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_asphalt",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "brickred2",
       "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "desgreengrass",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_airportdoors1",
+      "width": 256,
       "height": 128,
       "format": "DXT1",
       "alpha": false
@@ -30,9 +30,16 @@
       "alpha": false
     },
     {
-      "name": "ws_airportdoors1",
+      "name": "ws_asphalt",
       "width": 256,
-      "height": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_skywins4",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -47,13 +54,6 @@
       "name": "ws_tunnelwall2",
       "width": 128,
       "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "desgreengrass",
-      "width": 256,
-      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

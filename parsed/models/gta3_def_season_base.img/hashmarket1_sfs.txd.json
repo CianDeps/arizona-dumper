@@ -2,13 +2,6 @@
   "type": "txd",
   "textures": [
     {
-      "name": "eb_firesc1_LAe2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
       "name": "bluapartwall1_256",
       "width": 128,
       "height": 128,
@@ -16,16 +9,9 @@
       "alpha": false
     },
     {
-      "name": "ws_alley_conc3",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "concretenewb256",
-      "width": 128,
-      "height": 128,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -37,6 +23,20 @@
       "alpha": false
     },
     {
+      "name": "eb_firesc1_LAe2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
+      "name": "sw_sheddoor2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "woodboards2",
       "width": 128,
       "height": 128,
@@ -44,9 +44,9 @@
       "alpha": false
     },
     {
-      "name": "sw_sheddoor2",
-      "width": 256,
-      "height": 256,
+      "name": "ws_alley_conc3",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     }

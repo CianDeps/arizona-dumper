@@ -17,8 +17,8 @@
     },
     {
       "name": "cj_sheetmetal",
-      "width": 128,
-      "height": 128,
+      "width": 64,
+      "height": 64,
       "format": "DXT1",
       "alpha": false
     },
@@ -45,22 +45,22 @@
     },
     {
       "name": "dt_road_stoplinea",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "kbpavement_test",
       "width": 512,
       "height": 512,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "kbpavement_test",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "road1256",
-      "width": 256,
-      "height": 256,
+      "width": 512,
+      "height": 512,
       "format": "DXT1",
       "alpha": false
     },

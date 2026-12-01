@@ -2,30 +2,9 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_rooftarmac1",
+      "name": "gz_vic1a",
       "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "sfe_arch1",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "poshsfe3",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "posh_eagle3_sfe",
-      "width": 256,
-      "height": 256,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -44,9 +23,23 @@
       "alpha": false
     },
     {
-      "name": "gz_vic1a",
+      "name": "poshsfe3",
       "width": 256,
-      "height": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "posh_eagle3_sfe",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "sfe_arch1",
+      "width": 128,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -54,6 +47,13 @@
       "name": "sfe_arch2",
       "width": 256,
       "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     }

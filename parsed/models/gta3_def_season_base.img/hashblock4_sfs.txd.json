@@ -2,7 +2,7 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_altz_wall2bluetop",
+      "name": "concretenewb256",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -12,32 +12,11 @@
       "name": "redshade2_64",
       "width": 64,
       "height": 64,
-      "format": "DXT3",
+      "format": "DXT5",
       "alpha": true
     },
     {
-      "name": "concretenewb256",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_rooftarmac1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_apartmentpink2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_apartmentmankyb2",
+      "name": "ws_altz_wall2bluetop",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -51,7 +30,77 @@
       "alpha": false
     },
     {
+      "name": "ws_apartmentmankyb2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_apartmentmint1",
+      "width": 256,
+      "height": 512,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_apartmentmint2",
+      "width": 256,
+      "height": 512,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_apartmentmint3",
+      "width": 16,
+      "height": 512,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_apartmentpink1",
+      "width": 256,
+      "height": 512,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_apartmentpink2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_apartmentred1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_apartmentred2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "ws_dom's",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_hashbanner",
+      "width": 512,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_japwin",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -72,58 +121,9 @@
       "alpha": false
     },
     {
-      "name": "ws_apartmentred2",
+      "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_japwin",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_apartmentred1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_hashbanner",
-      "width": 512,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_apartmentmint2",
-      "width": 256,
-      "height": 512,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_apartmentmint3",
-      "width": 16,
-      "height": 512,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_apartmentmint1",
-      "width": 256,
-      "height": 512,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_apartmentpink1",
-      "width": 256,
-      "height": 512,
       "format": "DXT1",
       "alpha": false
     }

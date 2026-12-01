@@ -402,8 +402,8 @@
     },
     {
       "name": "ws_rooftarmac1LOD",
-      "width": 64,
-      "height": 64,
+      "width": 32,
+      "height": 32,
       "format": "DXT1",
       "alpha": false
     },
@@ -472,17 +472,17 @@
     },
     {
       "name": "ws_white_wall1",
-      "width": 64,
-      "height": 64,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     },
     {
       "name": "ws_corr_2_plain",
-      "width": 64,
-      "height": 64,
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
-      "alpha": true
+      "alpha": false
     }
   ]
 }

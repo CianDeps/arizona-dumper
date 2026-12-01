@@ -2,35 +2,7 @@
   "type": "txd",
   "textures": [
     {
-      "name": "pierbuild_roof1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "pierbuild_btm2",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "pierbuild_top1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "pierbuild_btm1",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "windoresidential256",
+      "name": "bluapartwall1_256",
       "width": 128,
       "height": 128,
       "format": "DXT1",
@@ -44,41 +16,6 @@
       "alpha": false
     },
     {
-      "name": "wallwashv128",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "mp_bluemetaldoor_256",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_rollerdoor_silver",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "pierbuild_btm3",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "office01_law",
-      "width": 128,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "corugwall1",
       "width": 128,
       "height": 128,
@@ -86,11 +23,18 @@
       "alpha": false
     },
     {
-      "name": "ws_security_door",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
+      "name": "dt_bridge_rail_texture",
+      "width": 64,
+      "height": 128,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
+      "name": "footplate_gz",
+      "width": 64,
+      "height": 32,
+      "format": "DXT5",
+      "alpha": true
     },
     {
       "name": "genwndw01_128",
@@ -100,35 +44,7 @@
       "alpha": false
     },
     {
-      "name": "bluapartwall1_256",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "parking2plain",
-      "width": 512,
-      "height": 512,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "dt_bridge_rail_texture",
-      "width": 64,
-      "height": 128,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "footplate_gz",
-      "width": 64,
-      "height": 32,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "helipad_bits",
+      "name": "helipad_base",
       "width": 128,
       "height": 128,
       "format": "DXT1",
@@ -142,9 +58,16 @@
       "alpha": false
     },
     {
-      "name": "helipad_base",
+      "name": "helipad_bits",
       "width": 128,
       "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "helipad_grey1",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -163,9 +86,23 @@
       "alpha": false
     },
     {
-      "name": "helipad_grey1",
+      "name": "mp_bluemetaldoor_256",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "office01_law",
       "width": 128,
-      "height": 128,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "parking2plain",
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -173,8 +110,71 @@
       "name": "partition_gz",
       "width": 32,
       "height": 64,
-      "format": "DXT3",
+      "format": "DXT5",
       "alpha": true
+    },
+    {
+      "name": "pierbuild_btm1",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "pierbuild_btm2",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "pierbuild_btm3",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "pierbuild_roof1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "pierbuild_top1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "wallwashv128",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "windoresidential256",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_rollerdoor_silver",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_security_door",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
     }
   ]
 }

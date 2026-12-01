@@ -2,7 +2,14 @@
   "type": "txd",
   "textures": [
     {
-      "name": "sf_pave2",
+      "name": "Alumox64b",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "coasty_bit3_sfe",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -16,22 +23,15 @@
       "alpha": false
     },
     {
-      "name": "coasty_bit3_sfe",
+      "name": "concretenewb256",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_whitestripe",
+      "name": "corrRoof_64HV",
       "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_navystation",
-      "width": 256,
       "height": 128,
       "format": "DXT1",
       "alpha": false
@@ -44,21 +44,7 @@
       "alpha": false
     },
     {
-      "name": "Alumox64b",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "corrRoof_64HV",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_sandstone1",
+      "name": "sf_pave2",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -79,9 +65,23 @@
       "alpha": false
     },
     {
+      "name": "ws_navystation",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_sandstone1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "ws_sub_pen_conc3",
-      "width": 512,
-      "height": 512,
+      "width": 256,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
@@ -100,7 +100,7 @@
       "alpha": false
     },
     {
-      "name": "concretenewb256",
+      "name": "ws_whitestripe",
       "width": 128,
       "height": 128,
       "format": "DXT1",

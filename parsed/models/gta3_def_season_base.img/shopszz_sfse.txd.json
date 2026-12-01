@@ -2,13 +2,6 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_newshop",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "buymorejeans",
       "width": 256,
       "height": 256,
@@ -16,23 +9,9 @@
       "alpha": false
     },
     {
-      "name": "ws_rooftarmac1",
+      "name": "concretenewb256",
       "width": 256,
       "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_shopfront1b",
-      "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_shopfront1a",
-      "width": 256,
-      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -51,8 +30,29 @@
       "alpha": false
     },
     {
-      "name": "concretenewb256",
-      "width": 128,
+      "name": "ws_newshop",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_rooftarmac1",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_shopfront1a",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_shopfront1b",
+      "width": 256,
       "height": 128,
       "format": "DXT1",
       "alpha": false

@@ -2,25 +2,18 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_whitewall2_bottom",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_whitewall2_top",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "fire_esc_fence",
       "width": 64,
       "height": 64,
-      "format": "DXT1",
+      "format": "DXT5",
       "alpha": true
+    },
+    {
+      "name": "ws_bridgepavement2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
     },
     {
       "name": "ws_footbridge",
@@ -30,7 +23,14 @@
       "alpha": false
     },
     {
-      "name": "ws_bridgepavement2",
+      "name": "ws_whitewall2_bottom",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_whitewall2_top",
       "width": 256,
       "height": 256,
       "format": "DXT1",

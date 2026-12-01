@@ -2,20 +2,6 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_carskidmarks",
-      "width": 256,
-      "height": 256,
-      "format": "DXT3",
-      "alpha": true
-    },
-    {
-      "name": "ws_asphalt2",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "dustyconcrete",
       "width": 128,
       "height": 128,
@@ -30,14 +16,28 @@
       "alpha": false
     },
     {
-      "name": "ws_sandstone1",
+      "name": "ws_altz_wall4",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_altz_wall4",
+      "name": "ws_asphalt2",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_carskidmarks",
+      "width": 256,
+      "height": 256,
+      "format": "DXT5",
+      "alpha": true
+    },
+    {
+      "name": "ws_sandstone1",
       "width": 256,
       "height": 256,
       "format": "DXT1",

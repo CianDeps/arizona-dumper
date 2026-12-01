@@ -2,8 +2,22 @@
   "type": "txd",
   "textures": [
     {
-      "name": "ws_corr_metal1",
+      "name": "alleydoor8",
       "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "Alumox64",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "garargeb2",
+      "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
@@ -16,22 +30,8 @@
       "alpha": false
     },
     {
-      "name": "Alumox64",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "alleydoor8",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_basheddoor2",
-      "width": 128,
+      "name": "ws_altz_wall4",
+      "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
@@ -44,7 +44,28 @@
       "alpha": false
     },
     {
+      "name": "ws_basheddoor2",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
       "name": "ws_corr_2_plaintiled",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_corr_metal1",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_corr_plastic",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -58,14 +79,7 @@
       "alpha": false
     },
     {
-      "name": "ws_corr_plastic",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_altz_wall4",
+      "name": "ws_rooftarmac1",
       "width": 256,
       "height": 256,
       "format": "DXT1",
@@ -79,21 +93,7 @@
       "alpha": false
     },
     {
-      "name": "ws_rooftarmac1",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "ws_xenon_used",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "garargeb2",
       "width": 256,
       "height": 256,
       "format": "DXT1",

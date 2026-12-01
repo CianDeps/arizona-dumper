@@ -2,22 +2,64 @@
   "type": "txd",
   "textures": [
     {
-      "name": "rooftiles1",
-      "width": 128,
+      "name": "bathtile01_int",
+      "width": 64,
       "height": 64,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_oldtowertop",
+      "name": "concretenewb256",
       "width": 256,
       "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_oldtowerbottom",
+      "name": "pavetilealley256128",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "rooftiles1",
       "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "slab64",
+      "width": 64,
+      "height": 64,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_buildblock1a",
+      "width": 128,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_buildblock1b",
+      "width": 128,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_cityhall3",
+      "width": 256,
+      "height": 256,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_cityhall5",
+      "width": 128,
       "height": 256,
       "format": "DXT1",
       "alpha": false
@@ -44,48 +86,6 @@
       "alpha": false
     },
     {
-      "name": "ws_w's_shopfront_top",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_w's_shopfront",
-      "width": 512,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_buildblock1a",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "slab64",
-      "width": 64,
-      "height": 64,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_cityhall3",
-      "width": 256,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_cityhall5",
-      "width": 128,
-      "height": 256,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
       "name": "ws_oldoffice7",
       "width": 128,
       "height": 256,
@@ -93,22 +93,15 @@
       "alpha": false
     },
     {
-      "name": "ws_shopfront1b",
+      "name": "ws_oldtowerbottom",
       "width": 256,
-      "height": 128,
+      "height": 256,
       "format": "DXT1",
       "alpha": false
     },
     {
-      "name": "ws_shopfront1a",
+      "name": "ws_oldtowertop",
       "width": 256,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "ws_buildblock1b",
-      "width": 128,
       "height": 256,
       "format": "DXT1",
       "alpha": false
@@ -121,9 +114,30 @@
       "alpha": false
     },
     {
-      "name": "bathtile01_int",
-      "width": 64,
-      "height": 64,
+      "name": "ws_shopfront1a",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_shopfront1b",
+      "width": 256,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_w's_shopfront",
+      "width": 512,
+      "height": 128,
+      "format": "DXT1",
+      "alpha": false
+    },
+    {
+      "name": "ws_w's_shopfront_top",
+      "width": 128,
+      "height": 128,
       "format": "DXT1",
       "alpha": false
     },
@@ -131,22 +145,8 @@
       "name": "ws_woodenscreen2",
       "width": 256,
       "height": 256,
-      "format": "DXT1",
+      "format": "DXT5",
       "alpha": true
-    },
-    {
-      "name": "pavetilealley256128",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
-    },
-    {
-      "name": "concretenewb256",
-      "width": 128,
-      "height": 128,
-      "format": "DXT1",
-      "alpha": false
     }
   ]
 }
