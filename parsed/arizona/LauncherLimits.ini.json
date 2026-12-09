@@ -1,6 +1,6 @@
 {
   "type": "config",
-  "lines": 141,
+  "lines": 146,
   "content": [
     "[DYNAMIC LIMITS]",
     "ColModels = 32511",
@@ -142,6 +142,11 @@
     "talk_period=50",
     "alpha=0.30",
     "size=0.10",
-    "life=0.45"
+    "life=0.45",
+    "[SNOWFALL]",
+    "enabled=1",
+    "flurries=1",
+    "density=2.0",
+    "speed=2.0"
   ]
 }
