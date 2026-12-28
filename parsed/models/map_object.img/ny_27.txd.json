@@ -1,0 +1,33 @@
+{
+  "type": "txd",
+  "textures": [
+    {
+      "name": "ny_27_light",
+      "width": 512,
+      "height": 512,
+      "format": "\u0015",
+      "alpha": true
+    },
+    {
+      "name": "ny_27_christ_tree",
+      "width": 1024,
+      "height": 1024,
+      "format": "DXT3",
+      "alpha": true
+    },
+    {
+      "name": "ny_27_ice_rink",
+      "width": 512,
+      "height": 512,
+      "format": "\u0015",
+      "alpha": true
+    },
+    {
+      "name": "lod_ny27_christ",
+      "width": 512,
+      "height": 512,
+      "format": "\u0016",
+      "alpha": false
+    }
+  ]
+}

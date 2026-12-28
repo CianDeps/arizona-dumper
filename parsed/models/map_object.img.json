@@ -1,7 +1,7 @@
 {
   "type": "img",
   "version": "v2",
-  "totalEntries": 1263,
+  "totalEntries": 1399,
   "entries": [
     {
       "name": "angar_factory.dff",
@@ -686,6 +686,10 @@
     {
       "name": "driv_sch_sign_2.dff",
       "size": 6144
+    },
+    {
+      "name": "dynsigns_ny.txd",
+      "size": 526336
     },
     {
       "name": "east25_backpack.dff",
@@ -1572,6 +1576,14 @@
       "size": 350208
     },
     {
+      "name": "garlands_ny27.dff",
+      "size": 4096
+    },
+    {
+      "name": "garlands_p_ny27.dff",
+      "size": 51200
+    },
+    {
       "name": "gasroad_arz.dff",
       "size": 192512
     },
@@ -2301,11 +2313,15 @@
     },
     {
       "name": "land_silicon09a.dff",
-      "size": 69632
+      "size": 51200
     },
     {
       "name": "land_silicon09b.dff",
-      "size": 141312
+      "size": 90112
+    },
+    {
+      "name": "land_silicon09b_f.dff",
+      "size": 36864
     },
     {
       "name": "lawnbushb1.dff",
@@ -2665,11 +2681,11 @@
     },
     {
       "name": "lod_d_silicon09a.dff",
-      "size": 8192
+      "size": 26624
     },
     {
       "name": "lod_d_silicon09b.dff",
-      "size": 14336
+      "size": 30720
     },
     {
       "name": "lod_easter.txd",
@@ -2896,6 +2912,126 @@
       "size": 12288
     },
     {
+      "name": "lod_nova_apart_1.dff",
+      "size": 6144
+    },
+    {
+      "name": "lod_nova_apt.txd",
+      "size": 241664
+    },
+    {
+      "name": "lod_nova_gar_1.dff",
+      "size": 4096
+    },
+    {
+      "name": "lod_nova_gar_2.dff",
+      "size": 6144
+    },
+    {
+      "name": "lod_nova_ground_a.dff",
+      "size": 20480
+    },
+    {
+      "name": "lod_nova_ground_b.dff",
+      "size": 24576
+    },
+    {
+      "name": "lod_nova_homes.txd",
+      "size": 483328
+    },
+    {
+      "name": "lod_nova_house_1.dff",
+      "size": 12288
+    },
+    {
+      "name": "lod_nova_house_2.dff",
+      "size": 4096
+    },
+    {
+      "name": "lod_nova_house_3.dff",
+      "size": 10240
+    },
+    {
+      "name": "lod_nova_house_3_1.dff",
+      "size": 10240
+    },
+    {
+      "name": "lod_nova_house_4.dff",
+      "size": 8192
+    },
+    {
+      "name": "lod_nova_house_5.dff",
+      "size": 6144
+    },
+    {
+      "name": "lod_nova_house_6.dff",
+      "size": 16384
+    },
+    {
+      "name": "lod_nova_house_7.dff",
+      "size": 10240
+    },
+    {
+      "name": "lod_nova_house_8.dff",
+      "size": 12288
+    },
+    {
+      "name": "lod_nova_house_8_1.dff",
+      "size": 12288
+    },
+    {
+      "name": "lod_nova_hs_kpp.dff",
+      "size": 4096
+    },
+    {
+      "name": "lod_nova_hs_st.dff",
+      "size": 2048
+    },
+    {
+      "name": "lod_nova_land.txd",
+      "size": 1443840
+    },
+    {
+      "name": "lod_nova_land01.dff",
+      "size": 14336
+    },
+    {
+      "name": "lod_nova_land02.dff",
+      "size": 26624
+    },
+    {
+      "name": "lod_nova_land03.dff",
+      "size": 81920
+    },
+    {
+      "name": "lod_nova_land04.dff",
+      "size": 145408
+    },
+    {
+      "name": "lod_nova_land05.dff",
+      "size": 28672
+    },
+    {
+      "name": "lod_nova_land06.dff",
+      "size": 100352
+    },
+    {
+      "name": "lod_nova_land07.dff",
+      "size": 104448
+    },
+    {
+      "name": "lod_nova_land08.dff",
+      "size": 6144
+    },
+    {
+      "name": "lod_nova_land09.dff",
+      "size": 112640
+    },
+    {
+      "name": "lod_nova_text_1.dff",
+      "size": 2048
+    },
+    {
       "name": "lod_nvm.txd",
       "size": 116736
     },
@@ -2962,6 +3098,14 @@
     {
       "name": "lod_ny26_t_trnk_tm1.dff",
       "size": 53248
+    },
+    {
+      "name": "lod_ny27_christ.dff",
+      "size": 36864
+    },
+    {
+      "name": "lod_ny27_loc.dff",
+      "size": 8192
     },
     {
       "name": "lod_nyar_arena_tm_1.dff",
@@ -3050,6 +3194,10 @@
     {
       "name": "lod_ny_25_shop_v3.dff",
       "size": 4096
+    },
+    {
+      "name": "lod_ny_27_santa_h.dff",
+      "size": 24576
     },
     {
       "name": "lod_ny_log_house.dff",
@@ -3469,7 +3617,7 @@
     },
     {
       "name": "map_object.col",
-      "size": 3604480
+      "size": 4581376
     },
     {
       "name": "map_object.ifp",
@@ -3544,12 +3692,276 @@
       "size": 10240
     },
     {
+      "name": "moon_loc_ny27.dff",
+      "size": 18432
+    },
+    {
       "name": "music_installation1.dff",
       "size": 79872
     },
     {
       "name": "new_trees.txd",
       "size": 12638208
+    },
+    {
+      "name": "nova_apart_1.dff",
+      "size": 727040
+    },
+    {
+      "name": "nova_apart_1_a.dff",
+      "size": 38912
+    },
+    {
+      "name": "nova_apart_bench.dff",
+      "size": 4096
+    },
+    {
+      "name": "nova_apart_fence.dff",
+      "size": 34816
+    },
+    {
+      "name": "nova_apart_lamp.dff",
+      "size": 6144
+    },
+    {
+      "name": "nova_apart_light.dff",
+      "size": 4096
+    },
+    {
+      "name": "nova_apart_planter.dff",
+      "size": 4096
+    },
+    {
+      "name": "nova_apart_veg.txd",
+      "size": 350208
+    },
+    {
+      "name": "nova_fence_1.dff",
+      "size": 16384
+    },
+    {
+      "name": "nova_fence_2.dff",
+      "size": 22528
+    },
+    {
+      "name": "nova_fence_4.dff",
+      "size": 10240
+    },
+    {
+      "name": "nova_fence_5.dff",
+      "size": 8192
+    },
+    {
+      "name": "nova_fence_6.dff",
+      "size": 2048
+    },
+    {
+      "name": "nova_fence_7.dff",
+      "size": 4096
+    },
+    {
+      "name": "nova_fence_8.dff",
+      "size": 8192
+    },
+    {
+      "name": "nova_fence_8_1.dff",
+      "size": 8192
+    },
+    {
+      "name": "nova_fense_0.dff",
+      "size": 333824
+    },
+    {
+      "name": "nova_fense_1.dff",
+      "size": 153600
+    },
+    {
+      "name": "nova_fense_2.dff",
+      "size": 317440
+    },
+    {
+      "name": "nova_fense_3.dff",
+      "size": 81920
+    },
+    {
+      "name": "nova_fense_4.dff",
+      "size": 186368
+    },
+    {
+      "name": "nova_fense_5.dff",
+      "size": 131072
+    },
+    {
+      "name": "nova_fense_6.dff",
+      "size": 233472
+    },
+    {
+      "name": "nova_gar_1.dff",
+      "size": 12288
+    },
+    {
+      "name": "nova_gar_2.dff",
+      "size": 22528
+    },
+    {
+      "name": "nova_ground_a.dff",
+      "size": 165888
+    },
+    {
+      "name": "nova_ground_b.dff",
+      "size": 167936
+    },
+    {
+      "name": "nova_hedge_a.dff",
+      "size": 10240
+    },
+    {
+      "name": "nova_hedge_b.dff",
+      "size": 14336
+    },
+    {
+      "name": "nova_homes.txd",
+      "size": 9359360
+    },
+    {
+      "name": "nova_house_1.dff",
+      "size": 165888
+    },
+    {
+      "name": "nova_house_2.dff",
+      "size": 333824
+    },
+    {
+      "name": "nova_house_3.dff",
+      "size": 77824
+    },
+    {
+      "name": "nova_house_3_1.dff",
+      "size": 77824
+    },
+    {
+      "name": "nova_house_4.dff",
+      "size": 92160
+    },
+    {
+      "name": "nova_house_5.dff",
+      "size": 307200
+    },
+    {
+      "name": "nova_house_6.dff",
+      "size": 90112
+    },
+    {
+      "name": "nova_house_7.dff",
+      "size": 129024
+    },
+    {
+      "name": "nova_house_8.dff",
+      "size": 182272
+    },
+    {
+      "name": "nova_house_8_1.dff",
+      "size": 182272
+    },
+    {
+      "name": "nova_hs_kpp.dff",
+      "size": 18432
+    },
+    {
+      "name": "nova_hs_kpp2.dff",
+      "size": 8192
+    },
+    {
+      "name": "nova_hs_st.dff",
+      "size": 30720
+    },
+    {
+      "name": "nova_land.txd",
+      "size": 12466176
+    },
+    {
+      "name": "nova_land01.dff",
+      "size": 65536
+    },
+    {
+      "name": "nova_land02.dff",
+      "size": 137216
+    },
+    {
+      "name": "nova_land03.dff",
+      "size": 313344
+    },
+    {
+      "name": "nova_land04.dff",
+      "size": 907264
+    },
+    {
+      "name": "nova_land05.dff",
+      "size": 151552
+    },
+    {
+      "name": "nova_land06.dff",
+      "size": 395264
+    },
+    {
+      "name": "nova_land07.dff",
+      "size": 741376
+    },
+    {
+      "name": "nova_land08.dff",
+      "size": 8192
+    },
+    {
+      "name": "nova_land08_s.dff",
+      "size": 4096
+    },
+    {
+      "name": "nova_land09.dff",
+      "size": 262144
+    },
+    {
+      "name": "nova_light_1.dff",
+      "size": 18432
+    },
+    {
+      "name": "nova_plant_1.dff",
+      "size": 10240
+    },
+    {
+      "name": "nova_plant_2.dff",
+      "size": 8192
+    },
+    {
+      "name": "nova_rock_1.dff",
+      "size": 67584
+    },
+    {
+      "name": "nova_rock_2.dff",
+      "size": 67584
+    },
+    {
+      "name": "nova_text_1.dff",
+      "size": 55296
+    },
+    {
+      "name": "nova_veg_2.dff",
+      "size": 20480
+    },
+    {
+      "name": "nova_veg_4.dff",
+      "size": 6144
+    },
+    {
+      "name": "nova_veg_5.dff",
+      "size": 6144
+    },
+    {
+      "name": "nova_veg_8.dff",
+      "size": 217088
+    },
+    {
+      "name": "nova_veg_8_1.dff",
+      "size": 217088
     },
     {
       "name": "nvm.txd",
@@ -4036,6 +4448,38 @@
       "size": 8192
     },
     {
+      "name": "ny27_loc.dff",
+      "size": 73728
+    },
+    {
+      "name": "ny27_loc_fense.dff",
+      "size": 727040
+    },
+    {
+      "name": "ny27_loc_garland.dff",
+      "size": 671744
+    },
+    {
+      "name": "ny27_loc_garland2.dff",
+      "size": 538624
+    },
+    {
+      "name": "ny27_loc_snow.dff",
+      "size": 286720
+    },
+    {
+      "name": "ny27_trees_1.dff",
+      "size": 90112
+    },
+    {
+      "name": "ny27_trees_2.dff",
+      "size": 79872
+    },
+    {
+      "name": "ny27_trees_3.dff",
+      "size": 86016
+    },
+    {
       "name": "nyar_arena.txd",
       "size": 4026368
     },
@@ -4169,11 +4613,99 @@
     },
     {
       "name": "ny_2026.txd",
-      "size": 1574912
+      "size": 3149824
     },
     {
       "name": "ny_2026_dop.txd",
       "size": 1400832
+    },
+    {
+      "name": "ny_25.txd",
+      "size": 6764544
+    },
+    {
+      "name": "ny_25_arch_v2.dff",
+      "size": 57344
+    },
+    {
+      "name": "ny_25_bench.dff",
+      "size": 32768
+    },
+    {
+      "name": "ny_25_house_1.dff",
+      "size": 743424
+    },
+    {
+      "name": "ny_25_house_2.dff",
+      "size": 487424
+    },
+    {
+      "name": "ny_25_house_3.dff",
+      "size": 579584
+    },
+    {
+      "name": "ny_25_light.dff",
+      "size": 45056
+    },
+    {
+      "name": "ny_25_mail.dff",
+      "size": 55296
+    },
+    {
+      "name": "ny_25_parking_st.dff",
+      "size": 38912
+    },
+    {
+      "name": "ny_25_portal.dff",
+      "size": 53248
+    },
+    {
+      "name": "ny_25_santa_h.dff",
+      "size": 1814528
+    },
+    {
+      "name": "ny_25_shop_v1.dff",
+      "size": 268288
+    },
+    {
+      "name": "ny_25_shop_v2.dff",
+      "size": 200704
+    },
+    {
+      "name": "ny_25_shop_v3.dff",
+      "size": 196608
+    },
+    {
+      "name": "ny_25_table.dff",
+      "size": 20480
+    },
+    {
+      "name": "ny_27.txd",
+      "size": 5595136
+    },
+    {
+      "name": "ny_27_christ_tree.dff",
+      "size": 253952
+    },
+    {
+      "name": "ny_27_numbers.dff",
+      "size": 106496
+    },
+    {
+      "name": "ny_27_rocket.dff",
+      "size": 368640
+    },
+    {
+      "name": "ny_27_rocket.txd",
+      "size": 1224704
+    },
+    {
+      "name": "ny_27_rocket_base.dff",
+      "size": 14336
+    },
+    {
+      "name": "ny_27_rocket_fense.dff",
+      "size": 4096
     },
     {
       "name": "ny_bow_house.dff",
@@ -4834,6 +5366,18 @@
     {
       "name": "sm_vegvbbigbrnS.dff",
       "size": 6144
+    },
+    {
+      "name": "space_ship.dff",
+      "size": 225280
+    },
+    {
+      "name": "space_ship.txd",
+      "size": 1492992
+    },
+    {
+      "name": "space_ship_l.dff",
+      "size": 2048
     },
     {
       "name": "stand_car_1.dff",

@@ -4363,227 +4363,6 @@
       ]
     },
     {
-      "name": "obj96a_tntc",
-      "bones": [
-        {
-          "name": "obj96a_tntc",
-          "keyframes": 2
-        },
-        {
-          "name": "base",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_B",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_B_01",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_B_02",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_B_03",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_B_end2_1",
-          "keyframes": 56
-        },
-        {
-          "name": "tentacle_B_end2_2",
-          "keyframes": 56
-        },
-        {
-          "name": "tentacle_B_end2_3",
-          "keyframes": 56
-        },
-        {
-          "name": "tentacle_B_end1_1",
-          "keyframes": 56
-        },
-        {
-          "name": "tentacle_B_end1_2",
-          "keyframes": 56
-        },
-        {
-          "name": "tentacle_B_end1_3",
-          "keyframes": 56
-        },
-        {
-          "name": "tentacle_B_end3_1",
-          "keyframes": 64
-        },
-        {
-          "name": "tentacle_B_end3_2",
-          "keyframes": 56
-        },
-        {
-          "name": "tentacle_B_end3_3",
-          "keyframes": 56
-        },
-        {
-          "name": "tentacle_A",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_A_01",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_A_02",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_A_03",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_A_end2_1",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_A_end2_2",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_A_end2_3",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_A_end1_1",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_A_end1_2",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_A_end1_3",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_A_end3_1",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_A_end3_2",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_A_end3_3",
-          "keyframes": 61
-        },
-        {
-          "name": "tentacle_C",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_C_01",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_C_02",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_C_03",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_C_end2_1",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_C_end2_2",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_C_end2_3",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_C_end1_1",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_C_end1_2",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_C_end1_3",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_C_end3_1",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_C_end3_2",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_C_end3_3",
-          "keyframes": 59
-        },
-        {
-          "name": "tentacle_D",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_D_01",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_D_02",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_D_03",
-          "keyframes": 120
-        },
-        {
-          "name": "tentacle_D_end2_1",
-          "keyframes": 58
-        },
-        {
-          "name": "tentacle_D_end2_2",
-          "keyframes": 58
-        },
-        {
-          "name": "tentacle_D_end2_3",
-          "keyframes": 58
-        },
-        {
-          "name": "tentacle_D_end1_1",
-          "keyframes": 58
-        },
-        {
-          "name": "tentacle_D_end1_2",
-          "keyframes": 58
-        },
-        {
-          "name": "tentacle_D_end1_3",
-          "keyframes": 58
-        },
-        {
-          "name": "tentacle_D_end3_1",
-          "keyframes": 66
-        },
-        {
-          "name": "tentacle_D_end3_2",
-          "keyframes": 58
-        },
-        {
-          "name": "tentacle_D_end3_3",
-          "keyframes": 58
-        }
-      ]
-    },
-    {
       "name": "obj98a_kgst_w",
       "bones": [
         {
@@ -5612,6 +5391,561 @@
         {
           "name": "ghost",
           "keyframes": 250
+        }
+      ]
+    },
+    {
+      "name": "obj100a_mandron",
+      "bones": [
+        {
+          "name": "basebody",
+          "keyframes": 99
+        },
+        {
+          "name": "rotator",
+          "keyframes": 99
+        },
+        {
+          "name": "arm_l",
+          "keyframes": 99
+        },
+        {
+          "name": "arm_r",
+          "keyframes": 99
+        },
+        {
+          "name": "down",
+          "keyframes": 99
+        },
+        {
+          "name": "engine",
+          "keyframes": 99
+        },
+        {
+          "name": "belt",
+          "keyframes": 99
+        },
+        {
+          "name": "obj100a_mandron",
+          "keyframes": 99
+        }
+      ]
+    },
+    {
+      "name": "obj100a_nimbs2",
+      "bones": [
+        {
+          "name": "nimb",
+          "keyframes": 80
+        },
+        {
+          "name": "obj100a_nimbs2",
+          "keyframes": 80
+        }
+      ]
+    },
+    {
+      "name": "obj100a_nimbs3",
+      "bones": [
+        {
+          "name": "nimb",
+          "keyframes": 80
+        },
+        {
+          "name": "obj100a_nimbs3",
+          "keyframes": 80
+        }
+      ]
+    },
+    {
+      "name": "obj100a_cards3",
+      "bones": [
+        {
+          "name": "base",
+          "keyframes": 272
+        },
+        {
+          "name": "card2",
+          "keyframes": 272
+        },
+        {
+          "name": "card3",
+          "keyframes": 272
+        },
+        {
+          "name": "card1",
+          "keyframes": 272
+        },
+        {
+          "name": "obj100a_cards3",
+          "keyframes": 272
+        }
+      ]
+    },
+    {
+      "name": "obj100a_crown2",
+      "bones": [
+        {
+          "name": "nimb",
+          "keyframes": 250
+        },
+        {
+          "name": "part1",
+          "keyframes": 250
+        },
+        {
+          "name": "part2",
+          "keyframes": 250
+        },
+        {
+          "name": "obj100a_crown2",
+          "keyframes": 250
+        }
+      ]
+    },
+    {
+      "name": "obj100a_crown3",
+      "bones": [
+        {
+          "name": "nimb",
+          "keyframes": 250
+        },
+        {
+          "name": "part1",
+          "keyframes": 250
+        },
+        {
+          "name": "part2",
+          "keyframes": 250
+        },
+        {
+          "name": "obj100a_crown3",
+          "keyframes": 250
+        }
+      ]
+    },
+    {
+      "name": "obj100a_scs3",
+      "bones": [
+        {
+          "name": "base",
+          "keyframes": 241
+        },
+        {
+          "name": "head",
+          "keyframes": 241
+        },
+        {
+          "name": "body",
+          "keyframes": 241
+        },
+        {
+          "name": "Arm1_R",
+          "keyframes": 241
+        },
+        {
+          "name": "Arm1_L",
+          "keyframes": 241
+        },
+        {
+          "name": "Arm2_L",
+          "keyframes": 241
+        },
+        {
+          "name": "Arm3_L",
+          "keyframes": 241
+        },
+        {
+          "name": "Arm2_R",
+          "keyframes": 241
+        },
+        {
+          "name": "Arm3_R",
+          "keyframes": 241
+        },
+        {
+          "name": "leg1_L",
+          "keyframes": 241
+        },
+        {
+          "name": "Leg1_R",
+          "keyframes": 241
+        },
+        {
+          "name": "Leg2_L",
+          "keyframes": 241
+        },
+        {
+          "name": "Leg3_L",
+          "keyframes": 241
+        },
+        {
+          "name": "Leg2_R",
+          "keyframes": 241
+        },
+        {
+          "name": "Leg3_R",
+          "keyframes": 241
+        },
+        {
+          "name": "rope_R",
+          "keyframes": 241
+        },
+        {
+          "name": "rope_L",
+          "keyframes": 241
+        },
+        {
+          "name": "obj100a_scs3",
+          "keyframes": 241
+        }
+      ]
+    },
+    {
+      "name": "obj100a_zkrl3",
+      "bones": [
+        {
+          "name": "wing1",
+          "keyframes": 60
+        },
+        {
+          "name": "obj100a_zkrl3",
+          "keyframes": 60
+        },
+        {
+          "name": "wing2",
+          "keyframes": 60
+        }
+      ]
+    },
+    {
+      "name": "obj100a_zmlt2",
+      "bones": [
+        {
+          "name": "obj100a_zmlt2",
+          "keyframes": 50
+        },
+        {
+          "name": "hammer",
+          "keyframes": 50
+        }
+      ]
+    },
+    {
+      "name": "obj100a_zmlt3",
+      "bones": [
+        {
+          "name": "obj100a_zmlt3",
+          "keyframes": 50
+        },
+        {
+          "name": "hammer",
+          "keyframes": 50
+        }
+      ]
+    },
+    {
+      "name": "obj100a_wnmb2",
+      "bones": [
+        {
+          "name": "base",
+          "keyframes": 100
+        },
+        {
+          "name": "obj100a_wnmb2",
+          "keyframes": 100
+        },
+        {
+          "name": "stone10",
+          "keyframes": 100
+        },
+        {
+          "name": "stone1",
+          "keyframes": 100
+        },
+        {
+          "name": "stone2",
+          "keyframes": 100
+        },
+        {
+          "name": "stone3",
+          "keyframes": 100
+        },
+        {
+          "name": "stone4",
+          "keyframes": 100
+        },
+        {
+          "name": "stone5",
+          "keyframes": 100
+        },
+        {
+          "name": "stone6",
+          "keyframes": 100
+        },
+        {
+          "name": "stone7",
+          "keyframes": 100
+        },
+        {
+          "name": "stone8",
+          "keyframes": 100
+        },
+        {
+          "name": "stone9",
+          "keyframes": 100
+        }
+      ]
+    },
+    {
+      "name": "obj100a_wnmb3",
+      "bones": [
+        {
+          "name": "base",
+          "keyframes": 100
+        },
+        {
+          "name": "obj100a_wnmb3",
+          "keyframes": 100
+        },
+        {
+          "name": "stone10",
+          "keyframes": 100
+        },
+        {
+          "name": "stone1",
+          "keyframes": 100
+        },
+        {
+          "name": "stone2",
+          "keyframes": 100
+        },
+        {
+          "name": "stone3",
+          "keyframes": 100
+        },
+        {
+          "name": "stone4",
+          "keyframes": 100
+        },
+        {
+          "name": "stone5",
+          "keyframes": 100
+        },
+        {
+          "name": "stone6",
+          "keyframes": 100
+        },
+        {
+          "name": "stone7",
+          "keyframes": 100
+        },
+        {
+          "name": "stone8",
+          "keyframes": 100
+        },
+        {
+          "name": "stone9",
+          "keyframes": 100
+        }
+      ]
+    },
+    {
+      "name": "obj100a_zojr3",
+      "bones": [
+        {
+          "name": "obj100a_zojr3",
+          "keyframes": 126
+        },
+        {
+          "name": "part5",
+          "keyframes": 126
+        },
+        {
+          "name": "part6",
+          "keyframes": 126
+        },
+        {
+          "name": "part1",
+          "keyframes": 126
+        },
+        {
+          "name": "part2",
+          "keyframes": 126
+        },
+        {
+          "name": "part3",
+          "keyframes": 126
+        },
+        {
+          "name": "part4",
+          "keyframes": 126
+        }
+      ]
+    },
+    {
+      "name": "obj100a_zsfer3",
+      "bones": [
+        {
+          "name": "base",
+          "keyframes": 80
+        },
+        {
+          "name": "center",
+          "keyframes": 80
+        },
+        {
+          "name": "obj100a_zsfer3",
+          "keyframes": 80
+        }
+      ]
+    },
+    {
+      "name": "obj100a_lnimb2",
+      "bones": [
+        {
+          "name": "nimb",
+          "keyframes": 80
+        },
+        {
+          "name": "obj100a_lnimb2",
+          "keyframes": 80
+        }
+      ]
+    },
+    {
+      "name": "obj100a_lnimb3",
+      "bones": [
+        {
+          "name": "nimb",
+          "keyframes": 80
+        },
+        {
+          "name": "obj100a_lnimb3",
+          "keyframes": 80
+        }
+      ]
+    },
+    {
+      "name": "obj100a_pshstz",
+      "bones": [
+        {
+          "name": "obj100a_pshstz",
+          "keyframes": 180
+        },
+        {
+          "name": "flake",
+          "keyframes": 180
+        },
+        {
+          "name": "rotator2",
+          "keyframes": 180
+        },
+        {
+          "name": "chain1",
+          "keyframes": 180
+        },
+        {
+          "name": "chain2",
+          "keyframes": 180
+        },
+        {
+          "name": "base_rotator",
+          "keyframes": 180
+        }
+      ]
+    },
+    {
+      "name": "obj100a_lttrny",
+      "bones": [
+        {
+          "name": "base",
+          "keyframes": 476
+        },
+        {
+          "name": "letter2",
+          "keyframes": 476
+        },
+        {
+          "name": "letter3",
+          "keyframes": 476
+        },
+        {
+          "name": "letter4",
+          "keyframes": 476
+        },
+        {
+          "name": "letter5",
+          "keyframes": 476
+        },
+        {
+          "name": "letter6",
+          "keyframes": 476
+        },
+        {
+          "name": "letter7",
+          "keyframes": 476
+        },
+        {
+          "name": "letter8",
+          "keyframes": 476
+        },
+        {
+          "name": "obj100a_lttrny",
+          "keyframes": 476
+        },
+        {
+          "name": "bell",
+          "keyframes": 476
+        },
+        {
+          "name": "bell2",
+          "keyframes": 476
+        },
+        {
+          "name": "letter1",
+          "keyframes": 476
+        }
+      ]
+    },
+    {
+      "name": "obj100a_clock",
+      "bones": [
+        {
+          "name": "obj100a_clock",
+          "keyframes": 875
+        },
+        {
+          "name": "base",
+          "keyframes": 875
+        },
+        {
+          "name": "dial",
+          "keyframes": 875
+        },
+        {
+          "name": "stars1",
+          "keyframes": 875
+        },
+        {
+          "name": "stars2",
+          "keyframes": 875
+        },
+        {
+          "name": "arrrowbig1",
+          "keyframes": 875
+        },
+        {
+          "name": "arrowsmall1",
+          "keyframes": 875
+        },
+        {
+          "name": "arrrowbig2",
+          "keyframes": 875
+        },
+        {
+          "name": "arrowsmall2",
+          "keyframes": 875
         }
       ]
     }

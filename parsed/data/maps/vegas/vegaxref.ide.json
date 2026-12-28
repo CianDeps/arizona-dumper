@@ -1,6 +1,6 @@
 {
   "type": "config",
-  "lines": 137,
+  "lines": 138,
   "content": [
     "objs",
     "3430, vegasbooth01, vegasbooth, 120, 0",
@@ -33,10 +33,10 @@
     "3457, vgnhseblk2, vgnhseblk1, 120, 2097156",
     "3458, vgncarshade1, vgncarshade1, 110, 0",
     "3459, vgntelepole1, vgntelepole, 100, 32768",
-    "3460, vegaslampost, vgnlpost, 62, 128",
+    "3460, vegaslampost, dynsigns_ny, 62, 2130048",
     "3461, tikitorch01_lvs, tikitorch, 90, 0",
     "3462, csrangel_lvs, ceaserangel, 120, 0",
-    "3463, vegaslampost2, vgnlpost, 62, 128",
+    "3463, vegaslampost2, dynsigns_ny, 62, 2130048",
     "3464, shabbyhouse03_lvs, vegashse2, 150, 2097152",
     "3465, vegspetrolpump, petrolpump, 100, 65536",
     "3466, shabbyhouse01_lvs, vegashse8, 150, 2097152",
@@ -138,6 +138,7 @@
     "anim",
     "end",
     "txdp",
+    "dynsigns_ny, vgnlpost",
     "end"
   ]
 }

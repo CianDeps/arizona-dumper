@@ -5,32 +5,23 @@
   "geometries": [
     {
       "index": 0,
-      "vertices": 86,
-      "triangles": 51,
+      "vertices": 543,
+      "triangles": 500,
       "materials": [
         {
           "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
+            "r": 204,
+            "g": 204,
+            "b": 204,
             "a": 255
           },
           "texture": null
         },
         {
           "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
-            "a": 255
-          },
-          "texture": null
-        },
-        {
-          "color": {
-            "r": 255,
-            "g": 255,
-            "b": 255,
+            "r": 204,
+            "g": 204,
+            "b": 204,
             "a": 255
           },
           "texture": null
@@ -38,9 +29,8 @@
       ]
     }
   ],
-  "frames": 2,
+  "frames": 1,
   "dummies": [
-    "lamppost1_L0",
-    "Omni02"
+    "lamppost1_L0"
   ]
 }

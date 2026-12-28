@@ -5,7 +5,7 @@
   "geometries": [
     {
       "index": 0,
-      "vertices": 3559,
+      "vertices": 4873,
       "triangles": 3134,
       "materials": [
         {
@@ -179,7 +179,7 @@
     },
     {
       "index": 3,
-      "vertices": 3697,
+      "vertices": 5262,
       "triangles": 3097,
       "materials": [
         {
@@ -410,7 +410,7 @@
     },
     {
       "index": 9,
-      "vertices": 1993,
+      "vertices": 1997,
       "triangles": 1458,
       "materials": [
         {
@@ -1011,15 +1011,6 @@
         },
         {
           "color": {
-            "r": 191,
-            "g": 191,
-            "b": 191,
-            "a": 255
-          },
-          "texture": null
-        },
-        {
-          "color": {
             "r": 255,
             "g": 60,
             "b": 0,
@@ -1059,6 +1050,15 @@
             "r": 255,
             "g": 153,
             "b": 0,
+            "a": 255
+          },
+          "texture": null
+        },
+        {
+          "color": {
+            "r": 191,
+            "g": 191,
+            "b": 191,
             "a": 255
           },
           "texture": null
@@ -1695,7 +1695,7 @@
   ],
   "frames": 65,
   "dummies": [
-    "by m2k",
+    "r4",
     "ped_frontseat",
     "ped_backseat",
     "exhaust",

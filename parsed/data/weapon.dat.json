@@ -1,6 +1,6 @@
 {
   "type": "config",
-  "lines": 424,
+  "lines": 433,
   "content": [
     "� UNARMED\t\tMELEE\t10.0  1.6\t-1\t-1\t\t0\t\tUNARMED\t\t4\t\t\t1\t\tnull",
     "� BRASSKNUCKLE\tMELEE\t10.0  1.6\t331\t-1\t\t0\t\tUNARMED\t\t4\t\t\t1\t\tnull",
@@ -404,6 +404,15 @@
     "$ obj98_revn3\t\tINSTANT_HIT\t35.0 55.0\t15294\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    0  0\t1.2\t 1.2 \t 6 28  7     6 28  7  20\t7031",
     "$ obj98_revn3\t\tINSTANT_HIT\t35.0 55.0\t15294\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    1  500\t1.2\t 1.5 \t 6 28  7     6 28  7  20\t7031",
     "$ obj98_revn3\t\tINSTANT_HIT\t35.0 55.0\t15294\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    2  999\t1.2  1.5 \t 6 28  7\t 6 28  7  20\t7031",
+    "$ obj100a_skanerw\t\tINSTANT_HIT\t35.0 55.0\t12210\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    0  0\t1.2\t 1.2 \t 6 28  7     6 28  7  20\t7031",
+    "$ obj100a_skanerw\t\tINSTANT_HIT\t35.0 55.0\t12210\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    1  500\t1.2\t 1.5 \t 6 28  7     6 28  7  20\t7031",
+    "$ obj100a_skanerw\t\tINSTANT_HIT\t35.0 55.0\t12210\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    2  999\t1.2  1.5 \t 6 28  7\t 6 28  7  20\t7031",
+    "$ obj100_lblast\t\tINSTANT_HIT\t35.0 55.0\t12223\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    0  0\t1.2\t 1.2 \t 6 28  7     6 28  7  20\t7031",
+    "$ obj100_lblast\t\tINSTANT_HIT\t35.0 55.0\t12223\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    1  500\t1.2\t 1.5 \t 6 28  7     6 28  7  20\t7031",
+    "$ obj100_lblast\t\tINSTANT_HIT\t35.0 55.0\t12223\t-1\t\t2\tpython\t\t7\t 140\t0.41  0.03  0.12    2  999\t1.2  1.5 \t 6 28  7\t 6 28  7  20\t7031",
+    "$ obj100_hpyearsht\t\t\tINSTANT_HIT\t40.0 60.0\t12226\t-1\t\t3\tshotgun\t\t1\t 10\t\t0.82 -0.02  0.25    0  0\t1.6  1.2 \t 6 38  7\t 6 40  7  10\t2031",
+    "$ obj100_hpyearsht\t\t\tINSTANT_HIT\t40.0 60.0\t12226\t-1\t\t3\tshotgun\t\t1\t 10\t\t0.82 -0.02  0.25    1  500\t1.6\t 1.5 \t 6 38  7\t 6 40  7  10\t2031",
+    "$ obj100_hpyearsht\t\t\tINSTANT_HIT\t40.0 60.0\t12226\t-1\t\t3\tshotgun\t\t1\t 10\t\t0.82 -0.02  0.25    2  999\t1.6  1.5 \t 6 38  7\t 6 40  7  10\t2031",
     "% python\t\t\t0.1\t\t0.5\t\t\t0.0\t\t0.0\t\t254\t633\t\t254\t633",
     "% pythonbad\t\t\t0.1\t\t0.55\t\t0.05\t0.0\t\t254\t633\t\t254\t633",
     "% colt45\t\t\t0.2\t\t0.6\t\t\t0.1\t\t0.1\t\t254\t633\t\t254\t633",

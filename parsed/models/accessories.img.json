@@ -1,7 +1,7 @@
 {
   "type": "img",
   "version": "v2",
-  "totalEntries": 2139,
+  "totalEntries": 2309,
   "entries": [
     {
       "name": "accs_east23.txd",
@@ -17,7 +17,7 @@
     },
     {
       "name": "acc_gmod.col",
-      "size": 624640
+      "size": 653312
     },
     {
       "name": "acs1.txd",
@@ -181,11 +181,11 @@
     },
     {
       "name": "anim_accs.ifp",
-      "size": 126976
+      "size": 813056
     },
     {
       "name": "anim_simp.ifp",
-      "size": 2498560
+      "size": 2828288
     },
     {
       "name": "armourburger.dff",
@@ -725,7 +725,587 @@
     },
     {
       "name": "obj100.txd",
-      "size": 264192
+      "size": 35174400
+    },
+    {
+      "name": "obj100a_bird.dff",
+      "size": 96256
+    },
+    {
+      "name": "obj100a_book2.dff",
+      "size": 90112
+    },
+    {
+      "name": "obj100a_book3.dff",
+      "size": 90112
+    },
+    {
+      "name": "obj100a_bubbles.dff",
+      "size": 133120
+    },
+    {
+      "name": "obj100a_cards3.dff",
+      "size": 38912
+    },
+    {
+      "name": "obj100a_clock.dff",
+      "size": 8192
+    },
+    {
+      "name": "obj100a_crown2.dff",
+      "size": 79872
+    },
+    {
+      "name": "obj100a_crown3.dff",
+      "size": 81920
+    },
+    {
+      "name": "obj100a_drbl.dff",
+      "size": 198656
+    },
+    {
+      "name": "obj100a_icejet.dff",
+      "size": 186368
+    },
+    {
+      "name": "obj100a_jester2.dff",
+      "size": 167936
+    },
+    {
+      "name": "obj100a_jester3.dff",
+      "size": 167936
+    },
+    {
+      "name": "obj100a_lnimb2.dff",
+      "size": 16384
+    },
+    {
+      "name": "obj100a_lnimb3.dff",
+      "size": 16384
+    },
+    {
+      "name": "obj100a_lttrny.dff",
+      "size": 108544
+    },
+    {
+      "name": "obj100a_mandron.dff",
+      "size": 133120
+    },
+    {
+      "name": "obj100a_nimbs2.dff",
+      "size": 75776
+    },
+    {
+      "name": "obj100a_nimbs3.dff",
+      "size": 77824
+    },
+    {
+      "name": "obj100a_pshstz.dff",
+      "size": 49152
+    },
+    {
+      "name": "obj100a_scs3.dff",
+      "size": 194560
+    },
+    {
+      "name": "obj100a_skanerw.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100a_tebby.dff",
+      "size": 90112
+    },
+    {
+      "name": "obj100a_wnmb2.dff",
+      "size": 34816
+    },
+    {
+      "name": "obj100a_wnmb3.dff",
+      "size": 36864
+    },
+    {
+      "name": "obj100a_wowl.dff",
+      "size": 57344
+    },
+    {
+      "name": "obj100a_zkrl3.dff",
+      "size": 94208
+    },
+    {
+      "name": "obj100a_zmlt2.dff",
+      "size": 104448
+    },
+    {
+      "name": "obj100a_zmlt3.dff",
+      "size": 106496
+    },
+    {
+      "name": "obj100a_zojr3.dff",
+      "size": 67584
+    },
+    {
+      "name": "obj100a_zsfer3.dff",
+      "size": 40960
+    },
+    {
+      "name": "obj100_akbtfl.dff",
+      "size": 159744
+    },
+    {
+      "name": "obj100_akcandy.dff",
+      "size": 159744
+    },
+    {
+      "name": "obj100_akcook.dff",
+      "size": 159744
+    },
+    {
+      "name": "obj100_akcyb.dff",
+      "size": 165888
+    },
+    {
+      "name": "obj100_akgoose.dff",
+      "size": 190464
+    },
+    {
+      "name": "obj100_akgrweb.dff",
+      "size": 159744
+    },
+    {
+      "name": "obj100_akheat.dff",
+      "size": 161792
+    },
+    {
+      "name": "obj100_aktrib.dff",
+      "size": 159744
+    },
+    {
+      "name": "obj100_amulmotb1.dff",
+      "size": 32768
+    },
+    {
+      "name": "obj100_amulmotb2.dff",
+      "size": 40960
+    },
+    {
+      "name": "obj100_amulmotb3.dff",
+      "size": 49152
+    },
+    {
+      "name": "obj100_armourmotb1.dff",
+      "size": 55296
+    },
+    {
+      "name": "obj100_armourmotb2.dff",
+      "size": 55296
+    },
+    {
+      "name": "obj100_armourmotb3.dff",
+      "size": 57344
+    },
+    {
+      "name": "obj100_armourww1.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100_armourww2.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100_armourww3.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100_arms1.dff",
+      "size": 100352
+    },
+    {
+      "name": "obj100_arms2.dff",
+      "size": 100352
+    },
+    {
+      "name": "obj100_arms3.dff",
+      "size": 102400
+    },
+    {
+      "name": "obj100_aurasnow.dff",
+      "size": 2048
+    },
+    {
+      "name": "obj100_bcam.dff",
+      "size": 86016
+    },
+    {
+      "name": "obj100_bimo.dff",
+      "size": 124928
+    },
+    {
+      "name": "obj100_boards1.dff",
+      "size": 12288
+    },
+    {
+      "name": "obj100_boards2.dff",
+      "size": 12288
+    },
+    {
+      "name": "obj100_boards3.dff",
+      "size": 14336
+    },
+    {
+      "name": "obj100_book1.dff",
+      "size": 61440
+    },
+    {
+      "name": "obj100_bootsmotb1.dff",
+      "size": 59392
+    },
+    {
+      "name": "obj100_bootsmotb2.dff",
+      "size": 59392
+    },
+    {
+      "name": "obj100_bootsmotb3.dff",
+      "size": 59392
+    },
+    {
+      "name": "obj100_bootsww1.dff",
+      "size": 63488
+    },
+    {
+      "name": "obj100_bootsww2.dff",
+      "size": 63488
+    },
+    {
+      "name": "obj100_bootsww3.dff",
+      "size": 63488
+    },
+    {
+      "name": "obj100_braceww1.dff",
+      "size": 61440
+    },
+    {
+      "name": "obj100_braceww2.dff",
+      "size": 61440
+    },
+    {
+      "name": "obj100_braceww3.dff",
+      "size": 61440
+    },
+    {
+      "name": "obj100_cards1.dff",
+      "size": 36864
+    },
+    {
+      "name": "obj100_cards2.dff",
+      "size": 36864
+    },
+    {
+      "name": "obj100_ckomps.dff",
+      "size": 38912
+    },
+    {
+      "name": "obj100_coat1.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100_coat2.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100_coat3.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100_crown1.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100_cvolk.dff",
+      "size": 73728
+    },
+    {
+      "name": "obj100_czvezd.dff",
+      "size": 14336
+    },
+    {
+      "name": "obj100_deergl.dff",
+      "size": 98304
+    },
+    {
+      "name": "obj100_djps.dff",
+      "size": 112640
+    },
+    {
+      "name": "obj100_eksbag.dff",
+      "size": 86016
+    },
+    {
+      "name": "obj100_firewr.dff",
+      "size": 139264
+    },
+    {
+      "name": "obj100_garland.dff",
+      "size": 149504
+    },
+    {
+      "name": "obj100_glovess1.dff",
+      "size": 28672
+    },
+    {
+      "name": "obj100_glovess2.dff",
+      "size": 28672
+    },
+    {
+      "name": "obj100_glovess3.dff",
+      "size": 28672
+    },
+    {
+      "name": "obj100_hands1.dff",
+      "size": 67584
+    },
+    {
+      "name": "obj100_hands2.dff",
+      "size": 71680
+    },
+    {
+      "name": "obj100_hands3.dff",
+      "size": 73728
+    },
+    {
+      "name": "obj100_hpjat.dff",
+      "size": 133120
+    },
+    {
+      "name": "obj100_hpyearsht.dff",
+      "size": 129024
+    },
+    {
+      "name": "obj100_icesh.dff",
+      "size": 26624
+    },
+    {
+      "name": "obj100_jester1.dff",
+      "size": 118784
+    },
+    {
+      "name": "obj100_jesteraura.dff",
+      "size": 26624
+    },
+    {
+      "name": "obj100_kushakmotb1.dff",
+      "size": 36864
+    },
+    {
+      "name": "obj100_kushakmotb2.dff",
+      "size": 57344
+    },
+    {
+      "name": "obj100_kushakmotb3.dff",
+      "size": 88064
+    },
+    {
+      "name": "obj100_lblast.dff",
+      "size": 116736
+    },
+    {
+      "name": "obj100_lnapl1.dff",
+      "size": 40960
+    },
+    {
+      "name": "obj100_lnapl2.dff",
+      "size": 45056
+    },
+    {
+      "name": "obj100_lnapl3.dff",
+      "size": 51200
+    },
+    {
+      "name": "obj100_lnar1.dff",
+      "size": 79872
+    },
+    {
+      "name": "obj100_lnar2.dff",
+      "size": 79872
+    },
+    {
+      "name": "obj100_lnar3.dff",
+      "size": 79872
+    },
+    {
+      "name": "obj100_lnimb.dff",
+      "size": 16384
+    },
+    {
+      "name": "obj100_lnimb1.dff",
+      "size": 14336
+    },
+    {
+      "name": "obj100_lpos1.dff",
+      "size": 36864
+    },
+    {
+      "name": "obj100_lpos2.dff",
+      "size": 47104
+    },
+    {
+      "name": "obj100_lpos3.dff",
+      "size": 61440
+    },
+    {
+      "name": "obj100_magaura.dff",
+      "size": 26624
+    },
+    {
+      "name": "obj100_maskmotb1.dff",
+      "size": 90112
+    },
+    {
+      "name": "obj100_maskmotb2.dff",
+      "size": 90112
+    },
+    {
+      "name": "obj100_maskmotb3.dff",
+      "size": 110592
+    },
+    {
+      "name": "obj100_mirror1.dff",
+      "size": 141312
+    },
+    {
+      "name": "obj100_mirror2.dff",
+      "size": 141312
+    },
+    {
+      "name": "obj100_mirror3.dff",
+      "size": 147456
+    },
+    {
+      "name": "obj100_mkir.dff",
+      "size": 120832
+    },
+    {
+      "name": "obj100_mmask1.dff",
+      "size": 77824
+    },
+    {
+      "name": "obj100_mmask2.dff",
+      "size": 77824
+    },
+    {
+      "name": "obj100_mmask3.dff",
+      "size": 77824
+    },
+    {
+      "name": "obj100_mnap1.dff",
+      "size": 118784
+    },
+    {
+      "name": "obj100_mnap2.dff",
+      "size": 118784
+    },
+    {
+      "name": "obj100_mnap3.dff",
+      "size": 118784
+    },
+    {
+      "name": "obj100_mpos1.dff",
+      "size": 147456
+    },
+    {
+      "name": "obj100_mpos2.dff",
+      "size": 147456
+    },
+    {
+      "name": "obj100_mpos3.dff",
+      "size": 147456
+    },
+    {
+      "name": "obj100_mskboots1.dff",
+      "size": 28672
+    },
+    {
+      "name": "obj100_mskboots2.dff",
+      "size": 28672
+    },
+    {
+      "name": "obj100_mskboots3.dff",
+      "size": 28672
+    },
+    {
+      "name": "obj100_msknar1.dff",
+      "size": 38912
+    },
+    {
+      "name": "obj100_msknar2.dff",
+      "size": 38912
+    },
+    {
+      "name": "obj100_msknar3.dff",
+      "size": 38912
+    },
+    {
+      "name": "obj100_nimbs1.dff",
+      "size": 57344
+    },
+    {
+      "name": "obj100_pends1.dff",
+      "size": 51200
+    },
+    {
+      "name": "obj100_pends2.dff",
+      "size": 51200
+    },
+    {
+      "name": "obj100_pends3.dff",
+      "size": 51200
+    },
+    {
+      "name": "obj100_scam.dff",
+      "size": 24576
+    },
+    {
+      "name": "obj100_scs1.dff",
+      "size": 188416
+    },
+    {
+      "name": "obj100_scs2.dff",
+      "size": 188416
+    },
+    {
+      "name": "obj100_shldww1.dff",
+      "size": 43008
+    },
+    {
+      "name": "obj100_shldww2.dff",
+      "size": 43008
+    },
+    {
+      "name": "obj100_shldww3.dff",
+      "size": 43008
+    },
+    {
+      "name": "obj100_shouls1.dff",
+      "size": 90112
+    },
+    {
+      "name": "obj100_shouls2.dff",
+      "size": 90112
+    },
+    {
+      "name": "obj100_shouls3.dff",
+      "size": 90112
+    },
+    {
+      "name": "obj100_shs.dff",
+      "size": 75776
+    },
+    {
+      "name": "obj100_sifiarm.dff",
+      "size": 36864
+    },
+    {
+      "name": "obj100_spraycan.dff",
+      "size": 92160
     },
     {
       "name": "obj100_swmo.dff",
@@ -734,6 +1314,102 @@
     {
       "name": "obj100_swmt.dff",
       "size": 36864
+    },
+    {
+      "name": "obj100_tabletmed.dff",
+      "size": 4096
+    },
+    {
+      "name": "obj100_winteryd.dff",
+      "size": 59392
+    },
+    {
+      "name": "obj100_wmask.dff",
+      "size": 47104
+    },
+    {
+      "name": "obj100_wnmb1.dff",
+      "size": 30720
+    },
+    {
+      "name": "obj100_wwaura.dff",
+      "size": 2048
+    },
+    {
+      "name": "obj100_zbot1.dff",
+      "size": 30720
+    },
+    {
+      "name": "obj100_zbot2.dff",
+      "size": 30720
+    },
+    {
+      "name": "obj100_zbot3.dff",
+      "size": 32768
+    },
+    {
+      "name": "obj100_zbpck1.dff",
+      "size": 79872
+    },
+    {
+      "name": "obj100_zbpck2.dff",
+      "size": 79872
+    },
+    {
+      "name": "obj100_zbpck3.dff",
+      "size": 79872
+    },
+    {
+      "name": "obj100_zhelm1.dff",
+      "size": 73728
+    },
+    {
+      "name": "obj100_zhelm2.dff",
+      "size": 73728
+    },
+    {
+      "name": "obj100_zhelm3.dff",
+      "size": 75776
+    },
+    {
+      "name": "obj100_zkrl1.dff",
+      "size": 94208
+    },
+    {
+      "name": "obj100_zkrl2.dff",
+      "size": 94208
+    },
+    {
+      "name": "obj100_zmask1.dff",
+      "size": 43008
+    },
+    {
+      "name": "obj100_zmask2.dff",
+      "size": 43008
+    },
+    {
+      "name": "obj100_zmask3.dff",
+      "size": 43008
+    },
+    {
+      "name": "obj100_zmlt1.dff",
+      "size": 102400
+    },
+    {
+      "name": "obj100_zojr1.dff",
+      "size": 65536
+    },
+    {
+      "name": "obj100_zojr2.dff",
+      "size": 65536
+    },
+    {
+      "name": "obj100_zsfer1.dff",
+      "size": 38912
+    },
+    {
+      "name": "obj100_zsfer2.dff",
+      "size": 38912
     },
     {
       "name": "obj10_backp_1.dff",
@@ -7229,7 +7905,7 @@
     },
     {
       "name": "obj96a_tntc.dff",
-      "size": 569344
+      "size": 565248
     },
     {
       "name": "obj96_ak47.dff",
@@ -8558,6 +9234,10 @@
     {
       "name": "xmasgun1.dff",
       "size": 69632
+    },
+    {
+      "name": "obj100_aurasteam.dff",
+      "size": 2048
     }
   ]
 }
